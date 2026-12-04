@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
-
+using TMPro;
 public class PlayerStats : MonoBehaviour
 {
     public int health = 3;
@@ -24,6 +24,8 @@ public class PlayerStats : MonoBehaviour
     private Animator animator;
     private Rigidbody2D rigidBody;
     private PlayerController playerController;
+    public TextMeshProUGUI scoreUI;
+    public static int score;
 
     void Start()
     {
@@ -45,6 +47,7 @@ public class PlayerStats : MonoBehaviour
                 spriteRenderer.enabled = true;
             }
         }
+        scoreUI.text=" "+score;
     }
 
     void SpriteFlicker()

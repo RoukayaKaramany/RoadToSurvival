@@ -32,7 +32,10 @@ public class PlayerController : MonoBehaviour
         animator = GetComponent<Animator>();
         rigidBody = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
-    }
+       
+
+}
+    
 
     void FixedUpdate()
     {
