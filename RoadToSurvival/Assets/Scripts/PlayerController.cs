@@ -23,8 +23,10 @@ public class PlayerController : MonoBehaviour
 
     private Animator animator;
     private Rigidbody2D rigidBody;
-    private SpriteRenderer spriteRenderer;
-
+    public SpriteRenderer spriteRenderer;
+    public LevelManager.WeaponMode currentWeaponMode;
+    public Transform shootingPoint;
+    public GameObject bullet;
     void Start()
     {
         animator = GetComponent<Animator>();
@@ -64,9 +66,11 @@ public class PlayerController : MonoBehaviour
             Attack();
         }
 
+
         animator.SetFloat("Speed", Mathf.Abs(rigidBody.velocity.x));
         animator.SetFloat("Height", rigidBody.velocity.y);
         animator.SetBool("Grounded", isGrounded);
+
     }
 
     void Jump()
@@ -76,6 +80,7 @@ public class PlayerController : MonoBehaviour
 
     void Attack()
     {
+        if(currentWeaponMode == LevelManager.WeaponMode.Bat){
         nextAttackTime = Time.time + timeBetweenAttacks;
         animator.SetTrigger("Attack");
 
@@ -91,11 +96,23 @@ public class PlayerController : MonoBehaviour
         batHitbox.transform.localPosition = hitboxPosition;
 
         batHitbox.enabled = true;
-        Invoke("EndAttack", batSwingTime);
+        Invoke("EndAttack", batSwingTime);}
+
+        if(currentWeaponMode == LevelManager.WeaponMode.Gun){
+            nextAttackTime = Time.time + timeBetweenAttacks;
+            animator.SetTrigger("Attack");
+            Instantiate(bullet, shootingPoint.position, shootingPoint.rotation);
+        }
     }
 
     void EndAttack()
     {
         batHitbox.enabled = false;
+    }
+
+
+    public void SetWeaponMode(LevelManager.WeaponMode mode)
+    {
+        currentWeaponMode = mode;
     }
 }
