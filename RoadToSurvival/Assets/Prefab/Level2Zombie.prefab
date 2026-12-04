@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 4155328680818571283}
   m_Layer: 7
   m_Name: Level2Zombie
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -187,7 +187,7 @@ MonoBehaviour:
   health: 3
   spriteRenderer: {fileID: 4155328680818571310}
   player: {fileID: 0}
-  stopDistance: 1.4
+  stopDistance: 1.8
   chaseRange: 12
   timeBetweenHits: 1.2
   firstHitDelay: 0.3
