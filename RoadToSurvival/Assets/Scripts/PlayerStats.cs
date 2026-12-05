@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
-
+using TMPro;
 public class PlayerStats : MonoBehaviour
 {
     public int health = 3;
@@ -24,6 +24,8 @@ public class PlayerStats : MonoBehaviour
     private Animator animator;
     private Rigidbody2D rigidBody;
     private PlayerController playerController;
+    public TextMeshProUGUI scoreUI;
+    public static int score;
 
     void Start()
     {
@@ -45,6 +47,7 @@ public class PlayerStats : MonoBehaviour
                 spriteRenderer.enabled = true;
             }
         }
+        scoreUI.text=" "+score;
     }
 
     void SpriteFlicker()
@@ -70,7 +73,7 @@ public class PlayerStats : MonoBehaviour
                 health = 0;
             }
 
-            UpdateHealthBar();
+            //UpdateHealthBar();
             Debug.Log("Player Health: " + health.ToString());
 
             if (health == 0)
@@ -88,14 +91,14 @@ public class PlayerStats : MonoBehaviour
     public void RestoreHealth()
     {
         health = maxHealth;
-        UpdateHealthBar();
+        //UpdateHealthBar();
     }
 
-    void UpdateHealthBar()
+    /*void UpdateHealthBar()
     {
         healthBar.fillAmount = (float)health / maxHealth;
     }
-
+*/
     void Die()
     {
         Debug.Log("Gameover");

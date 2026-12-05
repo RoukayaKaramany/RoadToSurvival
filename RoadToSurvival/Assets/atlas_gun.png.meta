@@ -112,8 +112,8 @@ TextureImporter:
         y: 1937
         width: 108
         height: 210
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.5000001, y: 0.06651844}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -133,8 +133,8 @@ TextureImporter:
         y: 1944
         width: 106
         height: 203
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.5000006, y: 0.04421952}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -154,8 +154,8 @@ TextureImporter:
         y: 1944
         width: 106
         height: 203
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.514079, y: 0.04421952}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -175,8 +175,8 @@ TextureImporter:
         y: 1944
         width: 106
         height: 203
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.5140784, y: 0.03686824}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -197,7 +197,7 @@ TextureImporter:
         width: 117
         height: 203
       alignment: 9
-      pivot: {x: 0.4701, y: 0.0049}
+      pivot: {x: 0.41908082, y: 0.12987259}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -218,7 +218,7 @@ TextureImporter:
         width: 114
         height: 203
       alignment: 9
-      pivot: {x: 0.4825, y: 0.0049}
+      pivot: {x: 0.41704732, y: 0.11517003}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -239,7 +239,7 @@ TextureImporter:
         width: 112
         height: 194
       alignment: 9
-      pivot: {x: 0.4732, y: 0.0103}
+      pivot: {x: 0.4065797, y: 0.05645437}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -260,7 +260,7 @@ TextureImporter:
         width: 109
         height: 203
       alignment: 9
-      pivot: {x: 0.4587, y: 0.0049}
+      pivot: {x: 0.4313181, y: 0.10781875}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -281,7 +281,7 @@ TextureImporter:
         width: 183
         height: 184
       alignment: 9
-      pivot: {x: 0.5984, y: 0.0054}
+      pivot: {x: 0.42715088, y: 0.06217293}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -302,7 +302,7 @@ TextureImporter:
         width: 175
         height: 191
       alignment: 9
-      pivot: {x: 0.5943, y: 0.0052}
+      pivot: {x: 0.3896397, y: 0.083331846}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -323,7 +323,7 @@ TextureImporter:
         width: 187
         height: 186
       alignment: 9
-      pivot: {x: 0.6203, y: 0.0054}
+      pivot: {x: 0.46069434, y: 0.06958599}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -344,7 +344,7 @@ TextureImporter:
         width: 181
         height: 186
       alignment: 9
-      pivot: {x: 0.6105, y: 0.0054}
+      pivot: {x: 0.44560385, y: 0.061562814}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -364,8 +364,8 @@ TextureImporter:
         y: 1063
         width: 175
         height: 188
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.39766985, y: 0.055480957}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -385,8 +385,8 @@ TextureImporter:
         y: 1080
         width: 177
         height: 186
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.43255097, y: 0.050701182}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -407,7 +407,7 @@ TextureImporter:
         width: 177
         height: 168
       alignment: 9
-      pivot: {x: 0.6356, y: 0.006}
+      pivot: {x: 0.39952752, y: 0.06818063}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -424,11 +424,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1196
-        y: 1081
+        y: 1082
         width: 180
         height: 170
       alignment: 9
-      pivot: {x: 0.5306, y: 0.0059}
+      pivot: {x: 0.29580826, y: 0.07005687}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -448,8 +448,8 @@ TextureImporter:
         y: 799
         width: 190
         height: 160
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.39954546, y: 0.056923676}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -470,7 +470,7 @@ TextureImporter:
         width: 201
         height: 136
       alignment: 9
-      pivot: {x: 0.4975, y: 0.0074}
+      pivot: {x: 0.4839347, y: 0.0775712}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -491,7 +491,7 @@ TextureImporter:
         width: 178
         height: 144
       alignment: 9
-      pivot: {x: 0.4972, y: 0.0069}
+      pivot: {x: 0.50485915, y: 0.07317267}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -512,7 +512,7 @@ TextureImporter:
         width: 248
         height: 88
       alignment: 9
-      pivot: {x: 0.496, y: 0.0114}
+      pivot: {x: 0.4355311, y: 0.07336981}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -533,7 +533,7 @@ TextureImporter:
         width: 188
         height: 169
       alignment: 9
-      pivot: {x: 0.4548, y: 0.0059}
+      pivot: {x: 0.38953504, y: 0.08656988}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -554,7 +554,7 @@ TextureImporter:
         width: 272
         height: 169
       alignment: 9
-      pivot: {x: 0.3529, y: 0.0059}
+      pivot: {x: 0.292754, y: 0.05430215}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -575,7 +575,7 @@ TextureImporter:
         width: 277
         height: 170
       alignment: 9
-      pivot: {x: 0.3628, y: 0.0059}
+      pivot: {x: 0.298818, y: 0.06203685}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -596,7 +596,7 @@ TextureImporter:
         width: 265
         height: 171
       alignment: 9
-      pivot: {x: 0.3679, y: 0.0058}
+      pivot: {x: 0.31645462, y: 0.053635623}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -616,8 +616,8 @@ TextureImporter:
         y: 230
         width: 224
         height: 170
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.37827572, y: 0.050908796}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -637,8 +637,8 @@ TextureImporter:
         y: 231
         width: 201
         height: 131
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.3372168, y: 0.073314406}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -658,8 +658,8 @@ TextureImporter:
         y: 236
         width: 253
         height: 103
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.44072592, y: 0.08968287}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -679,8 +679,8 @@ TextureImporter:
         y: 61
         width: 369
         height: 77
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.38546702, y: 0.0927776}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -700,8 +700,8 @@ TextureImporter:
         y: 61
         width: 422
         height: 77
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.37723747, y: 0.110482946}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
