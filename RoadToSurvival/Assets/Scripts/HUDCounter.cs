@@ -8,13 +8,13 @@ using TMPro;
 // to change PlayerStats, so the same line lives in this small script on the Canvas instead.
 public class HUDCounter : MonoBehaviour
 {
-    public TextMeshProUGUI coinCounter;
+    
     public TextMeshProUGUI supplyCounter;
     public int suppliesNeeded = 3;
 
     void Update()
     {
-        coinCounter.text = Collectable.score.ToString();
+        
         supplyCounter.text = "Supplies: " + SupplyPickup.collected + " / " + suppliesNeeded;
     }
 }

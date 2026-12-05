@@ -124,3 +124,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b8eeccd8b624d75b16ee3c5a4856120, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  MedicalKitPickUp: {fileID: 8300000, guid: eac1d87b5b9bf19479b641172404a732, type: 3}

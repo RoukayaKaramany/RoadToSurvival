@@ -15,7 +15,7 @@ public class PlayerController : MonoBehaviour
     public float groundCheckRadius;
     public LayerMask whatIsGround;
     private bool isGrounded;
-
+     
     public Collider2D batHitbox;
     public float batSwingTime;
     public float timeBetweenAttacks;
@@ -27,6 +27,9 @@ public class PlayerController : MonoBehaviour
     public LevelManager.WeaponMode currentWeaponMode;
     public Transform shootingPoint;
     public GameObject bullet;
+    public AudioClip ShootingSound;
+    
+    
     void Start()
     {
         animator = GetComponent<Animator>();
@@ -105,6 +108,7 @@ public class PlayerController : MonoBehaviour
             nextAttackTime = Time.time + timeBetweenAttacks;
             animator.SetTrigger("Attack");
             Instantiate(bullet, shootingPoint.position, shootingPoint.rotation);
+         AudioManager.Instance.PlayMusicSFX(ShootingSound);
         }
     }
 

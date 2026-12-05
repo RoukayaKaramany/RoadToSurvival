@@ -21,7 +21,7 @@ public class EnterLevel2 : MonoBehaviour
         if (other.tag == "Player" && SupplyPickup.collected >= suppliesNeeded)
         {
             SceneManager.LoadScene(2); // level_2 is number 2 in File > Build Settings
-            Debug.Log("Score: " + Collectable.score);
+            //Debug.Log("Score: " + Collectable.score);
         }
         else if (other.tag == "Player")
         {

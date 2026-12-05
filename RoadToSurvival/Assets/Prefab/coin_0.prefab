@@ -145,3 +145,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37e0b1595ebdc094082828f258b5d177, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  coin: {fileID: 8300000, guid: 6e91b33bcd814db43bf80b8d3a080fcb, type: 3}
