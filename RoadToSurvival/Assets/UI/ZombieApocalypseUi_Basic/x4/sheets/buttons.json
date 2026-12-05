@@ -1,0 +1,143 @@
+{
+  "frames": {
+    "button_primary_normal": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 640,
+        "h": 224
+      }
+    },
+    "button_primary_hover": {
+      "frame": {
+        "x": 640,
+        "y": 256,
+        "w": 640,
+        "h": 224
+      }
+    },
+    "button_primary_pressed": {
+      "frame": {
+        "x": 0,
+        "y": 480,
+        "w": 640,
+        "h": 224
+      }
+    },
+    "button_primary_disabled": {
+      "frame": {
+        "x": 640,
+        "y": 480,
+        "w": 640,
+        "h": 224
+      }
+    },
+    "button_secondary_normal": {
+      "frame": {
+        "x": 0,
+        "y": 704,
+        "w": 640,
+        "h": 224
+      }
+    },
+    "button_secondary_hover": {
+      "frame": {
+        "x": 640,
+        "y": 704,
+        "w": 640,
+        "h": 224
+      }
+    },
+    "button_secondary_pressed": {
+      "frame": {
+        "x": 0,
+        "y": 928,
+        "w": 640,
+        "h": 224
+      }
+    },
+    "button_secondary_disabled": {
+      "frame": {
+        "x": 640,
+        "y": 928,
+        "w": 640,
+        "h": 224
+      }
+    },
+    "button_icon_normal": {
+      "frame": {
+        "x": 0,
+        "y": 1152,
+        "w": 224,
+        "h": 224
+      }
+    },
+    "button_icon_hover": {
+      "frame": {
+        "x": 224,
+        "y": 1152,
+        "w": 224,
+        "h": 224
+      }
+    },
+    "button_icon_pressed": {
+      "frame": {
+        "x": 448,
+        "y": 1152,
+        "w": 224,
+        "h": 224
+      }
+    },
+    "button_icon_disabled": {
+      "frame": {
+        "x": 672,
+        "y": 1152,
+        "w": 224,
+        "h": 224
+      }
+    },
+    "button_round_normal": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      }
+    },
+    "button_round_hover": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      }
+    },
+    "button_round_pressed": {
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      }
+    },
+    "button_round_disabled": {
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      }
+    }
+  },
+  "meta": {
+    "app": "Cocotas Lab Asset Factory",
+    "image": "buttons.png",
+    "size": {
+      "w": 1280,
+      "h": 1376
+    },
+    "tile_size": 32,
+    "format": "RGBA8888",
+    "scale": 4
+  }
+}

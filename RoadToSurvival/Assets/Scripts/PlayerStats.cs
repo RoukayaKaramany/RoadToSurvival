@@ -73,7 +73,7 @@ public class PlayerStats : MonoBehaviour
                 health = 0;
             }
 
-            //UpdateHealthBar();
+            UpdateHealthBar();
             Debug.Log("Player Health: " + health.ToString());
 
             if (health == 0)
@@ -91,14 +91,14 @@ public class PlayerStats : MonoBehaviour
     public void RestoreHealth()
     {
         health = maxHealth;
-        //UpdateHealthBar();
+        UpdateHealthBar();
     }
 
-    /*void UpdateHealthBar()
+    void UpdateHealthBar()
     {
         healthBar.fillAmount = (float)health / maxHealth;
     }
-*/
+
     void Die()
     {
         Debug.Log("Gameover");

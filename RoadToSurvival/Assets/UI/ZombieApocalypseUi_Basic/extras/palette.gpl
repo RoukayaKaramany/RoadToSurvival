@@ -1,0 +1,105 @@
+GIMP Palette
+Name: Zombie Apocalypse UI
+Columns: 5
+#
+ 14  17   9	ink
+ 94  94  89	ink_soft
+241 239 229	label
+166 170 173	steel_hi
+150 154 157	steel_light
+130 135 138	steel_base
+110 114 116	steel_shade
+ 90  93  95	steel_lip
+ 99 102 104	plate_hi
+ 85  88  90	plate_light
+ 69  72  74	plate_base
+ 52  55  56	plate_shade
+ 36  38  39	plate_lip
+177 127 101	rust_hi
+169 105  72	rust_light
+150  86  50	rust_base
+125  65  39	rust_shade
+ 94  45  30	rust_lip
+231 185 157	hazard_hi
+242 154  98	hazard_light
+239 121  25	hazard_base
+211  98  19	hazard_shade
+174  78  30	hazard_lip
+112 114  95	olive_hi
+ 98 101  76	olive_light
+ 83  85  60	olive_base
+ 66  66  46	olive_shade
+ 47  47  33	olive_lip
+143  80  78	blood_hi
+138  58  58	blood_light
+121  40  43	blood_base
+ 93  29  33	blood_shade
+ 63  20  23	blood_lip
+196 235 147	toxic_hi
+172 222 100	toxic_light
+150 203  64	toxic_base
+116 183  55	toxic_shade
+ 86 158  57	toxic_lip
+248 240 211	caution_hi
+248 224 130	caution_light
+239 204  53	caution_base
+229 175  47	caution_shade
+209 148  57	caution_lip
+134 170 193	battery_hi
+107 154 183	battery_light
+ 85 135 165	battery_base
+ 69 111 141	battery_shade
+ 55  86 111	battery_lip
+145 123 171	violet_hi
+134  98 174	violet_light
+116  78 155	violet_base
+ 90  61 126	violet_shade
+ 62  45  91	violet_lip
+214 215 216	tape_hi
+198 199 201	tape_light
+178 180 183	tape_base
+157 160 163	tape_shade
+136 140 143	tape_lip
+184 162 140	wood_hi
+173 145 116	wood_light
+158 128  97	wood_base
+137 108  82	wood_shade
+112  88  69	wood_lip
+248 247 244	paper_hi
+244 242 235	paper_light
+234 228 212	paper_base
+221 212 192	paper_shade
+207 194 174	paper_lip
+ 47  48  46	grime_hi
+ 39  39  37	grime_light
+ 29  29  27	grime_base
+ 18  18  17	grime_shade
+  8   8   7	grime_lip
+ 34  37  36	screen_hi
+ 26  29  28	screen_light
+ 18  20  19	screen_base
+  9  11  10	screen_shade
+  3   4   4	screen_lip
+215 193 152	brass_hi
+203 175 119	brass_light
+184 154  94	brass_base
+163 129  79	brass_shade
+137 103  68	brass_lip
+167 183 162	skin_hi
+146 167 140	skin_light
+126 147 119	skin_base
+102 125 101	skin_shade
+ 82  99  85	skin_lip
+149 148 147	concrete_hi
+135 134 132	concrete_light
+117 116 114	concrete_base
+ 98  97  96	concrete_shade
+ 80  79  78	concrete_lip
+176 176 174	grey_hi
+159 160 157	grey_light
+140 140 138	grey_base
+119 119 117	grey_shade
+ 98  99  97	grey_lip
+251 117 112	vital
+237 217 213	vital_core
+201 203 204	scratch

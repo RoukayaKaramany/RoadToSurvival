@@ -1,0 +1,484 @@
+{
+  "note": "Margins in @1x pixels (left, top, right, bottom); multiply by 2 or 4 for x2/ and x4/. 'horizontal' pieces keep their height, 'vertical' pieces keep their width. 'tile' = that axis repeats its middle band with the given period (Godot Tile Fit, Unity Tiled) instead of stretching.",
+  "slices": {
+    "bar_fill_health": {
+      "size": [
+        208,
+        32
+      ],
+      "left": 20,
+      "top": 0,
+      "right": 20,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "bar_frame": {
+      "size": [
+        208,
+        32
+      ],
+      "left": 40,
+      "top": 0,
+      "right": 40,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "button_primary_disabled": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal",
+      "tile": {
+        "axis": "horizontal",
+        "period": 8
+      }
+    },
+    "button_primary_hover": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal",
+      "tile": {
+        "axis": "horizontal",
+        "period": 8
+      }
+    },
+    "button_primary_normal": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal",
+      "tile": {
+        "axis": "horizontal",
+        "period": 8
+      }
+    },
+    "button_primary_pressed": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal",
+      "tile": {
+        "axis": "horizontal",
+        "period": 8
+      }
+    },
+    "button_secondary_disabled": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "button_secondary_hover": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "button_secondary_normal": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "button_secondary_pressed": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "panel_iron": {
+      "size": [
+        128,
+        128
+      ],
+      "left": 32,
+      "top": 32,
+      "right": 32,
+      "bottom": 32,
+      "stretch": "both"
+    },
+    "panel_leather": {
+      "size": [
+        128,
+        128
+      ],
+      "left": 32,
+      "top": 32,
+      "right": 32,
+      "bottom": 32,
+      "stretch": "both",
+      "tile": {
+        "axis": "both",
+        "period": 8
+      }
+    },
+    "panel_parchment": {
+      "size": [
+        128,
+        128
+      ],
+      "left": 32,
+      "top": 32,
+      "right": 32,
+      "bottom": 32,
+      "stretch": "both"
+    },
+    "slider_fill": {
+      "size": [
+        160,
+        24
+      ],
+      "left": 14,
+      "top": 0,
+      "right": 14,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "slider_track": {
+      "size": [
+        160,
+        24
+      ],
+      "left": 14,
+      "top": 0,
+      "right": 14,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "tab_active": {
+      "size": [
+        128,
+        48
+      ],
+      "left": 24,
+      "top": 0,
+      "right": 24,
+      "bottom": 0,
+      "stretch": "horizontal",
+      "tile": {
+        "axis": "horizontal",
+        "period": 8
+      }
+    },
+    "tab_inactive": {
+      "size": [
+        128,
+        48
+      ],
+      "left": 24,
+      "top": 0,
+      "right": 24,
+      "bottom": 0,
+      "stretch": "horizontal"
+    }
+  },
+  "fill_areas": {
+    "bar_frame": {
+      "x": 16,
+      "y": 10,
+      "w": 176,
+      "h": 11
+    },
+    "bar_level_frame": {
+      "x": 50,
+      "y": 15,
+      "w": 178,
+      "h": 11
+    },
+    "bar_stain_frame": {
+      "x": 15,
+      "y": 9,
+      "w": 178,
+      "h": 14
+    },
+    "lantern_frame": {
+      "x": 20,
+      "y": 68,
+      "w": 24,
+      "h": 16
+    },
+    "slider_track": {
+      "x": 10.4,
+      "y": 10,
+      "w": 139.2,
+      "h": 4.8
+    },
+    "vial_frame": {
+      "x": 9.8,
+      "y": 30,
+      "w": 28.4,
+      "h": 58.2
+    }
+  },
+  "text_areas": {
+    "banner_event": {
+      "x": 36,
+      "y": 14,
+      "w": 248,
+      "h": 30
+    },
+    "banner_notice": {
+      "x": 36,
+      "y": 14,
+      "w": 184,
+      "h": 30
+    },
+    "bar_level_frame": {
+      "x": 12,
+      "y": 10,
+      "w": 20,
+      "h": 20
+    },
+    "button_bone_normal": {
+      "x": 22,
+      "y": 8,
+      "w": 116,
+      "h": 30
+    },
+    "button_glass_normal": {
+      "x": 22,
+      "y": 8,
+      "w": 116,
+      "h": 30
+    },
+    "button_primary_normal": {
+      "x": 22,
+      "y": 8,
+      "w": 116,
+      "h": 30
+    },
+    "button_secondary_normal": {
+      "x": 22,
+      "y": 8,
+      "w": 116,
+      "h": 30
+    },
+    "counter_coins": {
+      "x": 52,
+      "y": 13,
+      "w": 92,
+      "h": 20
+    },
+    "counter_gems": {
+      "x": 52,
+      "y": 13,
+      "w": 92,
+      "h": 20
+    },
+    "counter_lives": {
+      "x": 52,
+      "y": 13,
+      "w": 92,
+      "h": 20
+    },
+    "counter_nights": {
+      "x": 52,
+      "y": 13,
+      "w": 92,
+      "h": 20
+    },
+    "counter_plate": {
+      "x": 16,
+      "y": 13,
+      "w": 128,
+      "h": 20
+    },
+    "counter_score": {
+      "x": 52,
+      "y": 13,
+      "w": 92,
+      "h": 20
+    },
+    "counter_timer": {
+      "x": 52,
+      "y": 13,
+      "w": 92,
+      "h": 20
+    },
+    "craft_result_slot": {
+      "x": 12,
+      "y": 11,
+      "w": 56,
+      "h": 56
+    },
+    "dropdown": {
+      "x": 16,
+      "y": 8,
+      "w": 134,
+      "h": 28
+    },
+    "need_dial_frame": {
+      "x": 16,
+      "y": 16,
+      "w": 32,
+      "h": 32
+    },
+    "panel_dialog": {
+      "x": 18,
+      "y": 16,
+      "w": 156,
+      "h": 58
+    },
+    "panel_glass": {
+      "x": 14,
+      "y": 14,
+      "w": 100,
+      "h": 100
+    },
+    "panel_iron": {
+      "x": 12.6,
+      "y": 12.6,
+      "w": 102.80000000000001,
+      "h": 98.80000000000001
+    },
+    "panel_leather": {
+      "x": 12.6,
+      "y": 12.6,
+      "w": 102.80000000000001,
+      "h": 98.80000000000001
+    },
+    "panel_parchment": {
+      "x": 12.6,
+      "y": 12.6,
+      "w": 102.80000000000001,
+      "h": 98.80000000000001
+    },
+    "panel_titled": {
+      "x": 26,
+      "y": 13,
+      "w": 108,
+      "h": 22
+    },
+    "panel_tooltip": {
+      "x": 12,
+      "y": 9,
+      "w": 72,
+      "h": 28
+    },
+    "slot_empty": {
+      "x": 12,
+      "y": 11,
+      "w": 40,
+      "h": 40
+    },
+    "slot_epic": {
+      "x": 12,
+      "y": 11,
+      "w": 40,
+      "h": 40
+    },
+    "slot_hover": {
+      "x": 12,
+      "y": 11,
+      "w": 40,
+      "h": 40
+    },
+    "slot_legendary": {
+      "x": 12,
+      "y": 11,
+      "w": 40,
+      "h": 40
+    },
+    "slot_locked": {
+      "x": 12,
+      "y": 11,
+      "w": 40,
+      "h": 40
+    },
+    "slot_rare": {
+      "x": 12,
+      "y": 11,
+      "w": 40,
+      "h": 40
+    },
+    "slot_selected": {
+      "x": 12,
+      "y": 11,
+      "w": 40,
+      "h": 40
+    },
+    "slot_uncommon": {
+      "x": 12,
+      "y": 11,
+      "w": 40,
+      "h": 40
+    },
+    "status_frame_bad": {
+      "x": 8,
+      "y": 8,
+      "w": 32,
+      "h": 32
+    },
+    "status_frame_good": {
+      "x": 8,
+      "y": 8,
+      "w": 32,
+      "h": 32
+    },
+    "status_frame_neutral": {
+      "x": 8,
+      "y": 8,
+      "w": 32,
+      "h": 32
+    },
+    "tab_active": {
+      "x": 20,
+      "y": 14,
+      "w": 88,
+      "h": 28
+    },
+    "tab_inactive": {
+      "x": 20,
+      "y": 22,
+      "w": 88,
+      "h": 24
+    },
+    "title_banner": {
+      "x": 40,
+      "y": 14,
+      "w": 176,
+      "h": 26
+    }
+  }
+}

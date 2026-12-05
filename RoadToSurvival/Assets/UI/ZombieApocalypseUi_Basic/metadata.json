@@ -1,0 +1,909 @@
+{
+  "metadata_version": 1,
+  "id": "coco-140-zombie-apocalypse-ui-basic",
+  "slug": "zombie-apocalypse-ui",
+  "title": "Zombie Apocalypse UI Basic",
+  "theme": "zombie apocalypse UI and HUD kit: rusty scratched sheet metal, duct tape on the edges, darkened blood splatter, biohazard signs, an irregular heartbeat health meter",
+  "description": "A vector UI and HUD kit for zombie survival games: scratched steel and painted buttons in 4 states with duct tape round the ends, taped-up 9-slice panels, a heart monitor with steady, fast, irregular and flatline traces, an infection meter, biohazard signs, dried-blood decals, map pins, items and a full mobile kit. SVG + PNG 1x/2x/4x.",
+  "tags": [
+    "ui",
+    "hud",
+    "zombie",
+    "survival",
+    "apocalypse",
+    "horror",
+    "vector",
+    "svg",
+    "mobile",
+    "icons"
+  ],
+  "style": "illustrated",
+  "style_label": "Vector UI (SVG + PNG)",
+  "view": "UI / HUD",
+  "tile_size": 8,
+  "sprite_count": 60,
+  "animation_count": 0,
+  "frame_count": 60,
+  "categories": {
+    "buttons": 16,
+    "icons": 11,
+    "mobile": 10,
+    "panels": 3,
+    "slots": 3,
+    "bars": 2,
+    "controls": 7,
+    "tabs": 2,
+    "arrows": 6
+  },
+  "contents": [
+    {
+      "name": "button_primary_normal",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button: safety-orange painted steel (dark label), a strip of duct tape round each end, normal; label goes on top at runtime"
+    },
+    {
+      "name": "button_primary_hover",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button: safety-orange painted steel (dark label), a strip of duct tape round each end, hover; label goes on top at runtime"
+    },
+    {
+      "name": "button_primary_pressed",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button: safety-orange painted steel (dark label), a strip of duct tape round each end, pressed; label goes on top at runtime"
+    },
+    {
+      "name": "button_primary_disabled",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button: safety-orange painted steel (dark label), a strip of duct tape round each end, disabled; label goes on top at runtime"
+    },
+    {
+      "name": "button_secondary_normal",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button: olive drab painted steel, a strip of duct tape round each end, normal; label goes on top at runtime"
+    },
+    {
+      "name": "button_secondary_hover",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button: olive drab painted steel, a strip of duct tape round each end, hover; label goes on top at runtime"
+    },
+    {
+      "name": "button_secondary_pressed",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button: olive drab painted steel, a strip of duct tape round each end, pressed; label goes on top at runtime"
+    },
+    {
+      "name": "button_secondary_disabled",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button: olive drab painted steel, a strip of duct tape round each end, disabled; label goes on top at runtime"
+    },
+    {
+      "name": "button_icon_normal",
+      "category": "buttons",
+      "size": [
+        56,
+        56
+      ],
+      "frames": 1,
+      "description": "Square dark-steel icon button with a piece of tape on the corner, normal; put any 32 px icon on it"
+    },
+    {
+      "name": "button_icon_hover",
+      "category": "buttons",
+      "size": [
+        56,
+        56
+      ],
+      "frames": 1,
+      "description": "Square dark-steel icon button with a piece of tape on the corner, hover; put any 32 px icon on it"
+    },
+    {
+      "name": "button_icon_pressed",
+      "category": "buttons",
+      "size": [
+        56,
+        56
+      ],
+      "frames": 1,
+      "description": "Square dark-steel icon button with a piece of tape on the corner, pressed; put any 32 px icon on it"
+    },
+    {
+      "name": "button_icon_disabled",
+      "category": "buttons",
+      "size": [
+        56,
+        56
+      ],
+      "frames": 1,
+      "description": "Square dark-steel icon button with a piece of tape on the corner, disabled; put any 32 px icon on it"
+    },
+    {
+      "name": "button_round_normal",
+      "category": "buttons",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "Round bolted steel lid button with an orange paint mark and a strip of tape, normal; put any 32 px icon on it"
+    },
+    {
+      "name": "button_round_hover",
+      "category": "buttons",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "Round bolted steel lid button with an orange paint mark and a strip of tape, hover; put any 32 px icon on it"
+    },
+    {
+      "name": "button_round_pressed",
+      "category": "buttons",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "Round bolted steel lid button with an orange paint mark and a strip of tape, pressed; put any 32 px icon on it"
+    },
+    {
+      "name": "button_round_disabled",
+      "category": "buttons",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "Round bolted steel lid button with an orange paint mark and a strip of tape, disabled; put any 32 px icon on it"
+    },
+    {
+      "name": "heart",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Health (a dried-blood heart with a heartbeat, patched with tape)"
+    },
+    {
+      "name": "heart_empty",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Empty heart, flatlined (lost life)"
+    },
+    {
+      "name": "coin",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Brass coin stamped with a hex nut"
+    },
+    {
+      "name": "gem",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Blue crystal (premium currency)"
+    },
+    {
+      "name": "key",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "House key"
+    },
+    {
+      "name": "star",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Star (rating, favourites)"
+    },
+    {
+      "name": "star_empty",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Empty star"
+    },
+    {
+      "name": "settings",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Settings (steel cog, taped)"
+    },
+    {
+      "name": "pause",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Pause"
+    },
+    {
+      "name": "play",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Play"
+    },
+    {
+      "name": "home",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Home / safehouse (boarded-up cabin)"
+    },
+    {
+      "name": "button_a",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button A; 72 px touch target"
+    },
+    {
+      "name": "button_a_pressed",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button A, pressed"
+    },
+    {
+      "name": "button_b",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button B; 72 px touch target"
+    },
+    {
+      "name": "button_b_pressed",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button B, pressed"
+    },
+    {
+      "name": "button_x",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button X; 72 px touch target"
+    },
+    {
+      "name": "button_x_pressed",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button X, pressed"
+    },
+    {
+      "name": "button_y",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button Y; 72 px touch target"
+    },
+    {
+      "name": "button_y_pressed",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button Y, pressed"
+    },
+    {
+      "name": "button_pause",
+      "category": "mobile",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "HUD pause button; 64 px touch target"
+    },
+    {
+      "name": "button_pause_pressed",
+      "category": "mobile",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "HUD pause button, pressed"
+    },
+    {
+      "name": "panel_steel",
+      "category": "panels",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "description": "Scratched dark-steel window around a grime board, duct tape on two corners, a dried splatter on one (9-slice); chalk text"
+    },
+    {
+      "name": "panel_corrugated",
+      "category": "panels",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "description": "Steel window around a corrugated sheet (9-slice; tile the middle horizontally, period 8 px)"
+    },
+    {
+      "name": "panel_plywood",
+      "category": "panels",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "description": "Steel window around plywood boards (9-slice; tile the middle vertically, period 16 px); dark text"
+    },
+    {
+      "name": "slot_empty",
+      "category": "slots",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "Bolted steel inventory slot around a dark crate well, empty"
+    },
+    {
+      "name": "slot_hover",
+      "category": "slots",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "Inventory slot, hover / focus: lighter steel rim and chalk corner brackets"
+    },
+    {
+      "name": "slot_selected",
+      "category": "slots",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "Inventory slot, selected: safety-orange painted rim and chalk corner brackets"
+    },
+    {
+      "name": "bar_frame",
+      "category": "bars",
+      "size": [
+        208,
+        32
+      ],
+      "frames": 1,
+      "description": "Dark-steel casing around a grime trough, duct tape round both ends, for health, energy, stamina, XP and infection (3-slice)"
+    },
+    {
+      "name": "bar_fill_health",
+      "category": "bars",
+      "size": [
+        208,
+        32
+      ],
+      "frames": 1,
+      "description": "Health fill: same canvas as bar_frame; crop or 3-slice it to the value"
+    },
+    {
+      "name": "toggle_off",
+      "category": "controls",
+      "size": [
+        80,
+        40
+      ],
+      "frames": 1,
+      "description": "Slide switch, off"
+    },
+    {
+      "name": "toggle_on",
+      "category": "controls",
+      "size": [
+        80,
+        40
+      ],
+      "frames": 1,
+      "description": "Slide switch, on (orange groove)"
+    },
+    {
+      "name": "checkbox_off",
+      "category": "controls",
+      "size": [
+        40,
+        40
+      ],
+      "frames": 1,
+      "description": "Checkbox, off"
+    },
+    {
+      "name": "checkbox_on",
+      "category": "controls",
+      "size": [
+        40,
+        40
+      ],
+      "frames": 1,
+      "description": "Checkbox, on (spray-painted orange check)"
+    },
+    {
+      "name": "slider_track",
+      "category": "controls",
+      "size": [
+        160,
+        24
+      ],
+      "frames": 1,
+      "description": "Slider track (empty)"
+    },
+    {
+      "name": "slider_fill",
+      "category": "controls",
+      "size": [
+        160,
+        24
+      ],
+      "frames": 1,
+      "description": "Slider fill (safety orange): same canvas as the track; crop or 3-slice it to the value"
+    },
+    {
+      "name": "slider_knob",
+      "category": "controls",
+      "size": [
+        40,
+        40
+      ],
+      "frames": 1,
+      "description": "Hex-nut slider knob with an orange ring: centre it on the end of the fill"
+    },
+    {
+      "name": "tab_active",
+      "category": "tabs",
+      "size": [
+        128,
+        48
+      ],
+      "frames": 1,
+      "description": "Safety-orange painted tab with tape on both ends, selected: 8 px taller than the inactive tab; dark label"
+    },
+    {
+      "name": "tab_inactive",
+      "category": "tabs",
+      "size": [
+        128,
+        48
+      ],
+      "frames": 1,
+      "description": "Worn olive drab tab, not selected; chalk label"
+    },
+    {
+      "name": "arrow_up",
+      "category": "arrows",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Arrow up"
+    },
+    {
+      "name": "arrow_right",
+      "category": "arrows",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Arrow right"
+    },
+    {
+      "name": "arrow_down",
+      "category": "arrows",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Arrow down"
+    },
+    {
+      "name": "arrow_left",
+      "category": "arrows",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Arrow left"
+    },
+    {
+      "name": "cursor_arrow",
+      "category": "arrows",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Steel pointer cursor with an orange stripe; hotspot (5, 4)"
+    },
+    {
+      "name": "cursor_hand",
+      "category": "arrows",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Work-gloved hand cursor; hotspot (13, 3)"
+    }
+  ],
+  "zip_root": "ZombieApocalypseUi_Basic",
+  "files": [
+    "README.md",
+    "LICENSE.txt",
+    "metadata.json",
+    "preview.png",
+    "sprites/buttons/button_primary_normal.png",
+    "sprites/buttons/button_primary_hover.png",
+    "sprites/buttons/button_primary_pressed.png",
+    "sprites/buttons/button_primary_disabled.png",
+    "sprites/buttons/button_secondary_normal.png",
+    "sprites/buttons/button_secondary_hover.png",
+    "sprites/buttons/button_secondary_pressed.png",
+    "sprites/buttons/button_secondary_disabled.png",
+    "sprites/buttons/button_icon_normal.png",
+    "sprites/buttons/button_icon_hover.png",
+    "sprites/buttons/button_icon_pressed.png",
+    "sprites/buttons/button_icon_disabled.png",
+    "sprites/buttons/button_round_normal.png",
+    "sprites/buttons/button_round_hover.png",
+    "sprites/buttons/button_round_pressed.png",
+    "sprites/buttons/button_round_disabled.png",
+    "sprites/icons/heart.png",
+    "sprites/icons/heart_empty.png",
+    "sprites/icons/coin.png",
+    "sprites/icons/gem.png",
+    "sprites/icons/key.png",
+    "sprites/icons/star.png",
+    "sprites/icons/star_empty.png",
+    "sprites/icons/settings.png",
+    "sprites/icons/pause.png",
+    "sprites/icons/play.png",
+    "sprites/icons/home.png",
+    "sprites/mobile/button_a.png",
+    "sprites/mobile/button_a_pressed.png",
+    "sprites/mobile/button_b.png",
+    "sprites/mobile/button_b_pressed.png",
+    "sprites/mobile/button_x.png",
+    "sprites/mobile/button_x_pressed.png",
+    "sprites/mobile/button_y.png",
+    "sprites/mobile/button_y_pressed.png",
+    "sprites/mobile/button_pause.png",
+    "sprites/mobile/button_pause_pressed.png",
+    "sprites/panels/panel_steel.png",
+    "sprites/panels/panel_corrugated.png",
+    "sprites/panels/panel_plywood.png",
+    "sprites/slots/slot_empty.png",
+    "sprites/slots/slot_hover.png",
+    "sprites/slots/slot_selected.png",
+    "sprites/bars/bar_frame.png",
+    "sprites/bars/bar_fill_health.png",
+    "sprites/controls/toggle_off.png",
+    "sprites/controls/toggle_on.png",
+    "sprites/controls/checkbox_off.png",
+    "sprites/controls/checkbox_on.png",
+    "sprites/controls/slider_track.png",
+    "sprites/controls/slider_fill.png",
+    "sprites/controls/slider_knob.png",
+    "sprites/tabs/tab_active.png",
+    "sprites/tabs/tab_inactive.png",
+    "sprites/arrows/arrow_up.png",
+    "sprites/arrows/arrow_right.png",
+    "sprites/arrows/arrow_down.png",
+    "sprites/arrows/arrow_left.png",
+    "sprites/arrows/cursor_arrow.png",
+    "sprites/arrows/cursor_hand.png",
+    "sheets/buttons.png",
+    "sheets/buttons.json",
+    "sheets/icons.png",
+    "sheets/icons.json",
+    "sheets/mobile.png",
+    "sheets/mobile.json",
+    "sheets/panels.png",
+    "sheets/panels.json",
+    "sheets/slots.png",
+    "sheets/slots.json",
+    "sheets/bars.png",
+    "sheets/bars.json",
+    "sheets/controls.png",
+    "sheets/controls.json",
+    "sheets/tabs.png",
+    "sheets/tabs.json",
+    "sheets/arrows.png",
+    "sheets/arrows.json",
+    "x2/sprites/buttons/button_primary_normal.png",
+    "x2/sprites/buttons/button_primary_hover.png",
+    "x2/sprites/buttons/button_primary_pressed.png",
+    "x2/sprites/buttons/button_primary_disabled.png",
+    "x2/sprites/buttons/button_secondary_normal.png",
+    "x2/sprites/buttons/button_secondary_hover.png",
+    "x2/sprites/buttons/button_secondary_pressed.png",
+    "x2/sprites/buttons/button_secondary_disabled.png",
+    "x2/sprites/buttons/button_icon_normal.png",
+    "x2/sprites/buttons/button_icon_hover.png",
+    "x2/sprites/buttons/button_icon_pressed.png",
+    "x2/sprites/buttons/button_icon_disabled.png",
+    "x2/sprites/buttons/button_round_normal.png",
+    "x2/sprites/buttons/button_round_hover.png",
+    "x2/sprites/buttons/button_round_pressed.png",
+    "x2/sprites/buttons/button_round_disabled.png",
+    "x2/sprites/icons/heart.png",
+    "x2/sprites/icons/heart_empty.png",
+    "x2/sprites/icons/coin.png",
+    "x2/sprites/icons/gem.png",
+    "x2/sprites/icons/key.png",
+    "x2/sprites/icons/star.png",
+    "x2/sprites/icons/star_empty.png",
+    "x2/sprites/icons/settings.png",
+    "x2/sprites/icons/pause.png",
+    "x2/sprites/icons/play.png",
+    "x2/sprites/icons/home.png",
+    "x2/sprites/mobile/button_a.png",
+    "x2/sprites/mobile/button_a_pressed.png",
+    "x2/sprites/mobile/button_b.png",
+    "x2/sprites/mobile/button_b_pressed.png",
+    "x2/sprites/mobile/button_x.png",
+    "x2/sprites/mobile/button_x_pressed.png",
+    "x2/sprites/mobile/button_y.png",
+    "x2/sprites/mobile/button_y_pressed.png",
+    "x2/sprites/mobile/button_pause.png",
+    "x2/sprites/mobile/button_pause_pressed.png",
+    "x2/sprites/panels/panel_steel.png",
+    "x2/sprites/panels/panel_corrugated.png",
+    "x2/sprites/panels/panel_plywood.png",
+    "x2/sprites/slots/slot_empty.png",
+    "x2/sprites/slots/slot_hover.png",
+    "x2/sprites/slots/slot_selected.png",
+    "x2/sprites/bars/bar_frame.png",
+    "x2/sprites/bars/bar_fill_health.png",
+    "x2/sprites/controls/toggle_off.png",
+    "x2/sprites/controls/toggle_on.png",
+    "x2/sprites/controls/checkbox_off.png",
+    "x2/sprites/controls/checkbox_on.png",
+    "x2/sprites/controls/slider_track.png",
+    "x2/sprites/controls/slider_fill.png",
+    "x2/sprites/controls/slider_knob.png",
+    "x2/sprites/tabs/tab_active.png",
+    "x2/sprites/tabs/tab_inactive.png",
+    "x2/sprites/arrows/arrow_up.png",
+    "x2/sprites/arrows/arrow_right.png",
+    "x2/sprites/arrows/arrow_down.png",
+    "x2/sprites/arrows/arrow_left.png",
+    "x2/sprites/arrows/cursor_arrow.png",
+    "x2/sprites/arrows/cursor_hand.png",
+    "x2/sheets/buttons.png",
+    "x2/sheets/buttons.json",
+    "x2/sheets/icons.png",
+    "x2/sheets/icons.json",
+    "x2/sheets/mobile.png",
+    "x2/sheets/mobile.json",
+    "x2/sheets/panels.png",
+    "x2/sheets/panels.json",
+    "x2/sheets/slots.png",
+    "x2/sheets/slots.json",
+    "x2/sheets/bars.png",
+    "x2/sheets/bars.json",
+    "x2/sheets/controls.png",
+    "x2/sheets/controls.json",
+    "x2/sheets/tabs.png",
+    "x2/sheets/tabs.json",
+    "x2/sheets/arrows.png",
+    "x2/sheets/arrows.json",
+    "x4/sprites/buttons/button_primary_normal.png",
+    "x4/sprites/buttons/button_primary_hover.png",
+    "x4/sprites/buttons/button_primary_pressed.png",
+    "x4/sprites/buttons/button_primary_disabled.png",
+    "x4/sprites/buttons/button_secondary_normal.png",
+    "x4/sprites/buttons/button_secondary_hover.png",
+    "x4/sprites/buttons/button_secondary_pressed.png",
+    "x4/sprites/buttons/button_secondary_disabled.png",
+    "x4/sprites/buttons/button_icon_normal.png",
+    "x4/sprites/buttons/button_icon_hover.png",
+    "x4/sprites/buttons/button_icon_pressed.png",
+    "x4/sprites/buttons/button_icon_disabled.png",
+    "x4/sprites/buttons/button_round_normal.png",
+    "x4/sprites/buttons/button_round_hover.png",
+    "x4/sprites/buttons/button_round_pressed.png",
+    "x4/sprites/buttons/button_round_disabled.png",
+    "x4/sprites/icons/heart.png",
+    "x4/sprites/icons/heart_empty.png",
+    "x4/sprites/icons/coin.png",
+    "x4/sprites/icons/gem.png",
+    "x4/sprites/icons/key.png",
+    "x4/sprites/icons/star.png",
+    "x4/sprites/icons/star_empty.png",
+    "x4/sprites/icons/settings.png",
+    "x4/sprites/icons/pause.png",
+    "x4/sprites/icons/play.png",
+    "x4/sprites/icons/home.png",
+    "x4/sprites/mobile/button_a.png",
+    "x4/sprites/mobile/button_a_pressed.png",
+    "x4/sprites/mobile/button_b.png",
+    "x4/sprites/mobile/button_b_pressed.png",
+    "x4/sprites/mobile/button_x.png",
+    "x4/sprites/mobile/button_x_pressed.png",
+    "x4/sprites/mobile/button_y.png",
+    "x4/sprites/mobile/button_y_pressed.png",
+    "x4/sprites/mobile/button_pause.png",
+    "x4/sprites/mobile/button_pause_pressed.png",
+    "x4/sprites/panels/panel_steel.png",
+    "x4/sprites/panels/panel_corrugated.png",
+    "x4/sprites/panels/panel_plywood.png",
+    "x4/sprites/slots/slot_empty.png",
+    "x4/sprites/slots/slot_hover.png",
+    "x4/sprites/slots/slot_selected.png",
+    "x4/sprites/bars/bar_frame.png",
+    "x4/sprites/bars/bar_fill_health.png",
+    "x4/sprites/controls/toggle_off.png",
+    "x4/sprites/controls/toggle_on.png",
+    "x4/sprites/controls/checkbox_off.png",
+    "x4/sprites/controls/checkbox_on.png",
+    "x4/sprites/controls/slider_track.png",
+    "x4/sprites/controls/slider_fill.png",
+    "x4/sprites/controls/slider_knob.png",
+    "x4/sprites/tabs/tab_active.png",
+    "x4/sprites/tabs/tab_inactive.png",
+    "x4/sprites/arrows/arrow_up.png",
+    "x4/sprites/arrows/arrow_right.png",
+    "x4/sprites/arrows/arrow_down.png",
+    "x4/sprites/arrows/arrow_left.png",
+    "x4/sprites/arrows/cursor_arrow.png",
+    "x4/sprites/arrows/cursor_hand.png",
+    "x4/sheets/buttons.png",
+    "x4/sheets/buttons.json",
+    "x4/sheets/icons.png",
+    "x4/sheets/icons.json",
+    "x4/sheets/mobile.png",
+    "x4/sheets/mobile.json",
+    "x4/sheets/panels.png",
+    "x4/sheets/panels.json",
+    "x4/sheets/slots.png",
+    "x4/sheets/slots.json",
+    "x4/sheets/bars.png",
+    "x4/sheets/bars.json",
+    "x4/sheets/controls.png",
+    "x4/sheets/controls.json",
+    "x4/sheets/tabs.png",
+    "x4/sheets/tabs.json",
+    "x4/sheets/arrows.png",
+    "x4/sheets/arrows.json",
+    "extras/GUIDE.md",
+    "extras/fonts/BigShouldersStencil-OFL.txt",
+    "extras/nine_slice.json",
+    "extras/palette.gpl",
+    "extras/palette.png"
+  ],
+  "version": "1.0",
+  "created": "2026-10-30",
+  "license": {
+    "id": "cocotas-lab-asset-license-1.0",
+    "name": "Cocotas Lab Asset License 1.0",
+    "url": "https://cocotaslab.com/assets/license/",
+    "file": "LICENSE.txt"
+  },
+  "made_with": [
+    "procedural"
+  ],
+  "source_card": "COCO-140",
+  "paid": false,
+  "price": null,
+  "access": {
+    "tier": "free",
+    "requires": "email",
+    "watermark": "none: free Basic edition of a paid pack, clean zip"
+  },
+  "edition": "basic",
+  "parent": "coco-140-zombie-apocalypse-ui",
+  "full_sprite_count": 299,
+  "variant": "clean"
+}

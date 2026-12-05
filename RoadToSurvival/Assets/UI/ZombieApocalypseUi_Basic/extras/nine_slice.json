@@ -1,0 +1,462 @@
+{
+  "note": "Margins in @1x pixels (left, top, right, bottom); multiply by 2 or 4 for x2/ and x4/. 'horizontal' pieces keep their height, 'vertical' pieces keep their width. 'tile' = that axis repeats its middle band with the given period (Godot Tile Fit, Unity Tiled) instead of stretching.",
+  "slices": {
+    "bar_fill_health": {
+      "size": [
+        208,
+        32
+      ],
+      "left": 26,
+      "top": 0,
+      "right": 26,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "bar_frame": {
+      "size": [
+        208,
+        32
+      ],
+      "left": 40,
+      "top": 0,
+      "right": 40,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "button_primary_disabled": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "button_primary_hover": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "button_primary_normal": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "button_primary_pressed": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "button_secondary_disabled": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "button_secondary_hover": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "button_secondary_normal": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "button_secondary_pressed": {
+      "size": [
+        160,
+        56
+      ],
+      "left": 28,
+      "top": 0,
+      "right": 28,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "panel_corrugated": {
+      "size": [
+        128,
+        128
+      ],
+      "left": 32,
+      "top": 32,
+      "right": 32,
+      "bottom": 32,
+      "stretch": "both",
+      "tile": {
+        "axis": "horizontal",
+        "period": 8
+      }
+    },
+    "panel_plywood": {
+      "size": [
+        128,
+        128
+      ],
+      "left": 32,
+      "top": 32,
+      "right": 32,
+      "bottom": 32,
+      "stretch": "both",
+      "tile": {
+        "axis": "vertical",
+        "period": 16
+      }
+    },
+    "panel_steel": {
+      "size": [
+        128,
+        128
+      ],
+      "left": 32,
+      "top": 32,
+      "right": 32,
+      "bottom": 32,
+      "stretch": "both"
+    },
+    "slider_fill": {
+      "size": [
+        160,
+        24
+      ],
+      "left": 14,
+      "top": 0,
+      "right": 14,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "slider_track": {
+      "size": [
+        160,
+        24
+      ],
+      "left": 14,
+      "top": 0,
+      "right": 14,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "tab_active": {
+      "size": [
+        128,
+        48
+      ],
+      "left": 24,
+      "top": 0,
+      "right": 24,
+      "bottom": 0,
+      "stretch": "horizontal"
+    },
+    "tab_inactive": {
+      "size": [
+        128,
+        48
+      ],
+      "left": 24,
+      "top": 0,
+      "right": 24,
+      "bottom": 0,
+      "stretch": "horizontal"
+    }
+  },
+  "fill_areas": {
+    "bar_frame": {
+      "x": 22,
+      "y": 10,
+      "w": 164,
+      "h": 12
+    },
+    "bar_heartbeat_frame": {
+      "x": 22,
+      "y": 10,
+      "w": 164,
+      "h": 12
+    },
+    "bar_infection_frame": {
+      "x": 54,
+      "y": 15,
+      "w": 168,
+      "h": 11
+    },
+    "bar_level_frame": {
+      "x": 54,
+      "y": 15,
+      "w": 168,
+      "h": 11
+    },
+    "slider_track": {
+      "x": 10.4,
+      "y": 10,
+      "w": 139.2,
+      "h": 4.8
+    }
+  },
+  "text_areas": {
+    "banner_alert": {
+      "x": 40,
+      "y": 14,
+      "w": 240,
+      "h": 30
+    },
+    "banner_notice": {
+      "x": 40,
+      "y": 16,
+      "w": 176,
+      "h": 28
+    },
+    "bar_level_frame": {
+      "x": 12,
+      "y": 10,
+      "w": 20,
+      "h": 20
+    },
+    "button_danger_normal": {
+      "x": 28,
+      "y": 8,
+      "w": 104,
+      "h": 32
+    },
+    "button_primary_normal": {
+      "x": 28,
+      "y": 8,
+      "w": 104,
+      "h": 32
+    },
+    "button_secondary_normal": {
+      "x": 28,
+      "y": 8,
+      "w": 104,
+      "h": 32
+    },
+    "button_steel_normal": {
+      "x": 28,
+      "y": 8,
+      "w": 104,
+      "h": 32
+    },
+    "counter_ammo": {
+      "x": 52,
+      "y": 13,
+      "w": 88,
+      "h": 20
+    },
+    "counter_coins": {
+      "x": 52,
+      "y": 13,
+      "w": 88,
+      "h": 20
+    },
+    "counter_days": {
+      "x": 52,
+      "y": 13,
+      "w": 88,
+      "h": 20
+    },
+    "counter_gems": {
+      "x": 52,
+      "y": 13,
+      "w": 88,
+      "h": 20
+    },
+    "counter_kills": {
+      "x": 52,
+      "y": 13,
+      "w": 88,
+      "h": 20
+    },
+    "counter_lives": {
+      "x": 52,
+      "y": 13,
+      "w": 88,
+      "h": 20
+    },
+    "counter_plate": {
+      "x": 16,
+      "y": 13,
+      "w": 124,
+      "h": 20
+    },
+    "counter_score": {
+      "x": 52,
+      "y": 13,
+      "w": 88,
+      "h": 20
+    },
+    "counter_survivors": {
+      "x": 52,
+      "y": 13,
+      "w": 88,
+      "h": 20
+    },
+    "counter_timer": {
+      "x": 52,
+      "y": 13,
+      "w": 88,
+      "h": 20
+    },
+    "dropdown": {
+      "x": 16,
+      "y": 9,
+      "w": 132,
+      "h": 25
+    },
+    "monitor_frame": {
+      "x": 182,
+      "y": 38,
+      "w": 28,
+      "h": 18
+    },
+    "panel_corrugated": {
+      "x": 12.6,
+      "y": 12.6,
+      "w": 102.80000000000001,
+      "h": 98.80000000000001
+    },
+    "panel_dialog": {
+      "x": 18,
+      "y": 16,
+      "w": 152,
+      "h": 58
+    },
+    "panel_note": {
+      "x": 30,
+      "y": 18,
+      "w": 86,
+      "h": 94
+    },
+    "panel_plywood": {
+      "x": 12.6,
+      "y": 12.6,
+      "w": 102.80000000000001,
+      "h": 98.80000000000001
+    },
+    "panel_steel": {
+      "x": 12.6,
+      "y": 12.6,
+      "w": 102.80000000000001,
+      "h": 98.80000000000001
+    },
+    "panel_titled": {
+      "x": 26,
+      "y": 16,
+      "w": 108,
+      "h": 20
+    },
+    "panel_tooltip": {
+      "x": 12,
+      "y": 9,
+      "w": 72,
+      "h": 28
+    },
+    "sign_plate": {
+      "x": 16,
+      "y": 10,
+      "w": 128,
+      "h": 26
+    },
+    "slot_empty": {
+      "x": 12,
+      "y": 10,
+      "w": 40,
+      "h": 40
+    },
+    "slot_epic": {
+      "x": 12,
+      "y": 10,
+      "w": 40,
+      "h": 40
+    },
+    "slot_hover": {
+      "x": 12,
+      "y": 10,
+      "w": 40,
+      "h": 40
+    },
+    "slot_legendary": {
+      "x": 12,
+      "y": 10,
+      "w": 40,
+      "h": 40
+    },
+    "slot_locked": {
+      "x": 12,
+      "y": 10,
+      "w": 40,
+      "h": 40
+    },
+    "slot_rare": {
+      "x": 12,
+      "y": 10,
+      "w": 40,
+      "h": 40
+    },
+    "slot_selected": {
+      "x": 12,
+      "y": 10,
+      "w": 40,
+      "h": 40
+    },
+    "slot_uncommon": {
+      "x": 12,
+      "y": 10,
+      "w": 40,
+      "h": 40
+    },
+    "tab_active": {
+      "x": 22,
+      "y": 12,
+      "w": 84,
+      "h": 30
+    },
+    "tab_inactive": {
+      "x": 22,
+      "y": 20,
+      "w": 84,
+      "h": 26
+    },
+    "title_banner": {
+      "x": 40,
+      "y": 16,
+      "w": 176,
+      "h": 28
+    }
+  }
+}
