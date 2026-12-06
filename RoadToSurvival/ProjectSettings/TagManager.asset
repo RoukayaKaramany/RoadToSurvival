@@ -5,6 +5,8 @@ TagManager:
   serializedVersion: 2
   tags:
   - Enemy
+  - Fire
+  - BrokenGlass
   layers:
   - Default
   - TransparentFX
@@ -50,4 +52,7 @@ TagManager:
     locked: 0
   - name: character
     uniqueID: 1999320107
+    locked: 0
+  - name: foreground
+    uniqueID: 1267053045
     locked: 0
