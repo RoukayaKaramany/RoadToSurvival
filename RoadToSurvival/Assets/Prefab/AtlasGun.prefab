@@ -230,6 +230,7 @@ MonoBehaviour:
   currentWeaponMode: 1
   shootingPoint: {fileID: 5987337165963967729}
   bullet: {fileID: 1669027394506163580, guid: a60588f500b57e548a47d10f3d4ec6b3, type: 3}
+  ShootingSound: {fileID: 0}
 --- !u!114 &5987337166199444067
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -242,14 +243,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5be114fc1e494851b0fa69ccc8ac37e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  health: 3
-  maxHealth: 3
+  health: 120
+  maxHealth: 120
   healthBar: {fileID: 0}
   isDead: 0
   flickerDuration: 0.1
   isImmune: 0
   immunityDuration: 1
   respawnDelay: 2
+  scoreUI: {fileID: 0}
 --- !u!95 &5987337166199444066
 Animator:
   serializedVersion: 4

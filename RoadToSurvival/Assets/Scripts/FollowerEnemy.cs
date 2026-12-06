@@ -87,4 +87,9 @@ public class FollowerEnemy : EnemyController
             }
         }
     }
+    public void SetTarget(Transform target)
+{
+    player = target;
+    playerStats = target.GetComponent<PlayerStats>();
+}
 }
