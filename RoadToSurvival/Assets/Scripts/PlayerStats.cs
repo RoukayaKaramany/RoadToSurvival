@@ -138,4 +138,21 @@ public class PlayerStats : MonoBehaviour
         isImmune = true;
         immunityTime = 0f;
     }
+
+
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Fire"))
+        {
+            TakeDamage(20);
+            Debug.Log("Atlas touched fire! -20 HP");
+        }
+
+        else if (other.CompareTag("BrokenGlass"))
+        {
+            TakeDamage(10);
+            Debug.Log("Atlas touched broken glass! -10 HP");
+        }
+    }
+
 }
