@@ -1,14 +1,21 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.Audio;
+using UnityEngine.UI;
 public class Volume : MonoBehaviour
 {
-    public AudioMixer audioMixer;
-    public void setVolume (float volume){
-        audioMixer.SetFloat("Volume", volume);
+    private Slider volumeSlider;
+
+    private void Awake()
+    {
+        volumeSlider = GetComponent<Slider>();
     }
-    // Start is called before the first frame update
+
+    public void setVolume(float volume)
+    {
+        AudioListener.volume = Mathf.Clamp01(volume);
+    }
+
     void Start()
     {
         
@@ -17,6 +24,10 @@ public class Volume : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+   
+        if (volumeSlider != null)
+        {
+            setVolume(volumeSlider.value);
+        }
     }
 }

@@ -9,19 +9,19 @@ EditorUserSettings:
       value: 515250075c0c595e5f5a5e71122159444e4e4a2f7a7d7f602f284d66b4b76661
       flags: 0
     RecentlyUsedSceneGuid-1:
-      value: 50545653545350585c585f7446270e44454e1c287b7874347c2c1935b0e33260
-      flags: 0
-    RecentlyUsedSceneGuid-2:
       value: 50000053570408585d0d0d2713715d44414e1e727b7027317b704c35e1b2326c
       flags: 0
-    RecentlyUsedSceneGuid-3:
+    RecentlyUsedSceneGuid-2:
       value: 5609020454030d58550d0d2715270e44464e4b7329717634782a4431b1b86d60
       flags: 0
-    RecentlyUsedSceneGuid-4:
+    RecentlyUsedSceneGuid-3:
       value: 0153025601075f0e550a5a7a13750d44104f1c78747d226879704d62b3b1666b
       flags: 0
-    RecentlyUsedSceneGuid-5:
+    RecentlyUsedSceneGuid-4:
       value: 0500515355505e0b5a0b5576427b0844104e4f2f7e7f7363747f4c60b3e1636d
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 50545653545350585c585f7446270e44454e1c287b7874347c2c1935b0e33260
       flags: 0
     vcSharedLogLevel:
       value: 0d5e400f0650
