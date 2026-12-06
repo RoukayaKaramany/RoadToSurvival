@@ -14,8 +14,6 @@ public class FollowerEnemy : EnemyController
     private ZombieController zombie;
     private PlayerStats playerStats;
     private float nextHitTime;
-    
-    private SpriteRenderer spriteRenderer;
 
     void Start()
     {
