@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-public class Dialogue : MonoBehaviour
+public class Dialogue_5 : MonoBehaviour
 {
   
     public TextMeshProUGUI textDisplay;

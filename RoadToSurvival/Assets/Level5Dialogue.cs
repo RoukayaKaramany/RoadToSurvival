@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class Level5Dialogue : MonoBehaviour
 {
-    public Dialogue dialogueManager;
+    public Dialogue_5 dialogueManager;
     private bool dialogueStarted = false;
 
     void OnTriggerEnter2D(Collider2D other)
