@@ -8,7 +8,7 @@ public class Checkpoint : MonoBehaviour
     {
         if (other.tag == "Player")
         {
-            FindObjectOfType<LevelManager2>().currentCheckpoint = this.gameObject;
+            FindObjectOfType<LevelManager>().currentCheckpoint = this.gameObject;
             Debug.Log("Checkpoint reached: " + gameObject.name);
         }
     }
