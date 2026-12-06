@@ -1,0 +1,31 @@
+{
+  "frames": {
+    "bar_frame": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 832,
+        "h": 128
+      }
+    },
+    "bar_fill_health": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 832,
+        "h": 128
+      }
+    }
+  },
+  "meta": {
+    "app": "Cocotas Lab Asset Factory",
+    "image": "bars.png",
+    "size": {
+      "w": 832,
+      "h": 256
+    },
+    "tile_size": 32,
+    "format": "RGBA8888",
+    "scale": 4
+  }
+}

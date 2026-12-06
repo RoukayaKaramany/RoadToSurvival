@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
-
+using TMPro;
 public class PlayerStats : MonoBehaviour
 {
-    public int health = 3;
-    public int maxHealth = 3;
+    public int health = 120;
+    public int maxHealth = 120;
     public Image healthBar;
     public bool isDead = false;
 
@@ -24,6 +24,8 @@ public class PlayerStats : MonoBehaviour
     private Animator animator;
     private Rigidbody2D rigidBody;
     private PlayerController playerController;
+    public TextMeshProUGUI scoreUI;
+    public static int score;
 
     void Start()
     {
@@ -45,6 +47,7 @@ public class PlayerStats : MonoBehaviour
                 spriteRenderer.enabled = true;
             }
         }
+        scoreUI.text=" "+score;
     }
 
     void SpriteFlicker()
@@ -93,7 +96,7 @@ public class PlayerStats : MonoBehaviour
 
     void UpdateHealthBar()
     {
-        healthBar.fillAmount = (float)health / maxHealth;
+        healthBar.fillAmount = health / 120f;
     }
 
     void Die()
@@ -135,4 +138,21 @@ public class PlayerStats : MonoBehaviour
         isImmune = true;
         immunityTime = 0f;
     }
+
+
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Fire"))
+        {
+            TakeDamage(20);
+            Debug.Log("Atlas touched fire! -20 HP");
+        }
+
+        else if (other.CompareTag("BrokenGlass"))
+        {
+            TakeDamage(10);
+            Debug.Log("Atlas touched broken glass! -10 HP");
+        }
+    }
+
 }

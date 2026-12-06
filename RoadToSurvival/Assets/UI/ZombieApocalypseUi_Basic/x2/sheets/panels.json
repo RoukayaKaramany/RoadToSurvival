@@ -1,0 +1,39 @@
+{
+  "frames": {
+    "panel_steel": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      }
+    },
+    "panel_corrugated": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      }
+    },
+    "panel_plywood": {
+      "frame": {
+        "x": 0,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      }
+    }
+  },
+  "meta": {
+    "app": "Cocotas Lab Asset Factory",
+    "image": "panels.png",
+    "size": {
+      "w": 448,
+      "h": 768
+    },
+    "tile_size": 16,
+    "format": "RGBA8888",
+    "scale": 2
+  }
+}

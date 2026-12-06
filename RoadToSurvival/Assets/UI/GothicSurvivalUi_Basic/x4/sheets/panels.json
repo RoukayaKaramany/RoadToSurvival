@@ -1,0 +1,39 @@
+{
+  "frames": {
+    "panel_iron": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      }
+    },
+    "panel_leather": {
+      "frame": {
+        "x": 0,
+        "y": 512,
+        "w": 512,
+        "h": 512
+      }
+    },
+    "panel_parchment": {
+      "frame": {
+        "x": 0,
+        "y": 1024,
+        "w": 512,
+        "h": 512
+      }
+    }
+  },
+  "meta": {
+    "app": "Cocotas Lab Asset Factory",
+    "image": "panels.png",
+    "size": {
+      "w": 896,
+      "h": 1536
+    },
+    "tile_size": 32,
+    "format": "RGBA8888",
+    "scale": 4
+  }
+}

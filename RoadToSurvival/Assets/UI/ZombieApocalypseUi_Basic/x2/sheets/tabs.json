@@ -1,0 +1,31 @@
+{
+  "frames": {
+    "tab_active": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 96
+      }
+    },
+    "tab_inactive": {
+      "frame": {
+        "x": 0,
+        "y": 96,
+        "w": 256,
+        "h": 96
+      }
+    }
+  },
+  "meta": {
+    "app": "Cocotas Lab Asset Factory",
+    "image": "tabs.png",
+    "size": {
+      "w": 256,
+      "h": 192
+    },
+    "tile_size": 16,
+    "format": "RGBA8888",
+    "scale": 2
+  }
+}

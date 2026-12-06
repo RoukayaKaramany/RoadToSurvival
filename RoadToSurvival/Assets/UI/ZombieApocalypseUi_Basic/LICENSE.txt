@@ -1,0 +1,33 @@
+COCOTAS LAB ASSET LICENSE 1.0
+
+Pack: Zombie Apocalypse UI Basic (v1.0)
+Source: https://cocotaslab.com/assets/zombie-apocalypse-ui/
+Copyright (c) 2026 Cocotas Lab
+
+In short: use these assets in your games and apps, free or paid, and change
+them as much as you like. Don't resell or share the assets themselves, and
+don't use them to train AI.
+
+YOU MAY
+- Use the assets in personal and commercial games and apps, and in trailers,
+  screenshots and marketing for them. No limit on projects or copies sold.
+- Modify them: edit, recolor, crop, combine, animate.
+- Ship them inside your game or app, including in its source code
+  repository, as long as they are part of that game or app.
+
+YOU MAY NOT
+- Sell, share or redistribute the assets themselves, original or modified,
+  on their own or inside another asset pack, bundle, template or collection
+  (for example on an asset store, a marketplace or a download site).
+- Use the assets, or any part of them, in a dataset to train, fine-tune or
+  evaluate AI or machine learning models.
+
+CREDIT
+Credit is appreciated but optional. If you want to add it:
+"Assets by Cocotas Lab (cocotaslab.com)"
+
+NO WARRANTY
+The assets are provided "as is", without warranty of any kind. Cocotas Lab is
+not liable for any claim or damages arising from their use.
+
+Full license page: https://cocotaslab.com/assets/license/

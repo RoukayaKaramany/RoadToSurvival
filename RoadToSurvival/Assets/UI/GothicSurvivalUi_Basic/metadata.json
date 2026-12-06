@@ -1,0 +1,850 @@
+{
+  "metadata_version": 1,
+  "id": "coco-133-gothic-survival-ui-basic",
+  "slug": "gothic-survival-ui",
+  "title": "Gothic Survival UI Basic",
+  "theme": "UI and HUD kit for gothic horror and survival games",
+  "description": "A vector UI and HUD kit for gothic horror and survival games: blackened iron and oxblood leather buttons in 4 states, strap-hinge 9-slice panels, cracked-glass and stain bars, health and sanity vials, hunger / thirst / warmth / sanity dials, an oil lantern, status effects, crafting pieces, icons, items and a full mobile kit. SVG plus PNG at 1x, 2x and 4x.",
+  "tags": [
+    "ui",
+    "hud",
+    "gothic",
+    "horror",
+    "survival",
+    "dark",
+    "vector",
+    "svg",
+    "mobile",
+    "icons"
+  ],
+  "style": "illustrated",
+  "style_label": "Vector UI (SVG + PNG)",
+  "view": "UI / HUD",
+  "tile_size": 8,
+  "sprite_count": 56,
+  "animation_count": 0,
+  "frame_count": 56,
+  "categories": {
+    "buttons": 16,
+    "icons": 10,
+    "mobile": 10,
+    "panels": 3,
+    "tabs": 2,
+    "controls": 7,
+    "bars": 2,
+    "arrows": 6
+  },
+  "contents": [
+    {
+      "name": "button_primary_normal",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button with a stitched oxblood leather face in a blackened iron plate, normal; label goes on top at runtime"
+    },
+    {
+      "name": "button_primary_hover",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button with a stitched oxblood leather face in a blackened iron plate, hover; label goes on top at runtime"
+    },
+    {
+      "name": "button_primary_pressed",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button with a stitched oxblood leather face in a blackened iron plate, pressed; label goes on top at runtime"
+    },
+    {
+      "name": "button_primary_disabled",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button with a stitched oxblood leather face in a blackened iron plate, disabled; label goes on top at runtime"
+    },
+    {
+      "name": "button_secondary_normal",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button with a dark iron face in a blackened iron plate, normal; label goes on top at runtime"
+    },
+    {
+      "name": "button_secondary_hover",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button with a dark iron face in a blackened iron plate, hover; label goes on top at runtime"
+    },
+    {
+      "name": "button_secondary_pressed",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button with a dark iron face in a blackened iron plate, pressed; label goes on top at runtime"
+    },
+    {
+      "name": "button_secondary_disabled",
+      "category": "buttons",
+      "size": [
+        160,
+        56
+      ],
+      "frames": 1,
+      "description": "Button with a dark iron face in a blackened iron plate, disabled; label goes on top at runtime"
+    },
+    {
+      "name": "button_icon_normal",
+      "category": "buttons",
+      "size": [
+        56,
+        56
+      ],
+      "frames": 1,
+      "description": "Square iron icon button with a soot face, normal; put any 32 px icon on it"
+    },
+    {
+      "name": "button_icon_hover",
+      "category": "buttons",
+      "size": [
+        56,
+        56
+      ],
+      "frames": 1,
+      "description": "Square iron icon button with a soot face, hover; put any 32 px icon on it"
+    },
+    {
+      "name": "button_icon_pressed",
+      "category": "buttons",
+      "size": [
+        56,
+        56
+      ],
+      "frames": 1,
+      "description": "Square iron icon button with a soot face, pressed; put any 32 px icon on it"
+    },
+    {
+      "name": "button_icon_disabled",
+      "category": "buttons",
+      "size": [
+        56,
+        56
+      ],
+      "frames": 1,
+      "description": "Square iron icon button with a soot face, disabled; put any 32 px icon on it"
+    },
+    {
+      "name": "button_round_normal",
+      "category": "buttons",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "Round riveted iron button with a candle-lit notch, normal; put any 32 px icon on it"
+    },
+    {
+      "name": "button_round_hover",
+      "category": "buttons",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "Round riveted iron button with a candle-lit notch, hover; put any 32 px icon on it"
+    },
+    {
+      "name": "button_round_pressed",
+      "category": "buttons",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "Round riveted iron button with a candle-lit notch, pressed; put any 32 px icon on it"
+    },
+    {
+      "name": "button_round_disabled",
+      "category": "buttons",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "Round riveted iron button with a candle-lit notch, disabled; put any 32 px icon on it"
+    },
+    {
+      "name": "heart",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Health (a stitched heart)"
+    },
+    {
+      "name": "heart_empty",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Empty heart, cracked (lost life)"
+    },
+    {
+      "name": "coin",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Tarnished coin with a crescent stamp"
+    },
+    {
+      "name": "gem",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Blood garnet (premium currency)"
+    },
+    {
+      "name": "key",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Iron skeleton key"
+    },
+    {
+      "name": "star",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Star (rating, favourites)"
+    },
+    {
+      "name": "star_empty",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Empty star"
+    },
+    {
+      "name": "settings",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Settings (forged iron cog)"
+    },
+    {
+      "name": "pause",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Pause"
+    },
+    {
+      "name": "play",
+      "category": "icons",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Play"
+    },
+    {
+      "name": "button_a",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button A; 72 px touch target"
+    },
+    {
+      "name": "button_a_pressed",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button A, pressed"
+    },
+    {
+      "name": "button_b",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button B; 72 px touch target"
+    },
+    {
+      "name": "button_b_pressed",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button B, pressed"
+    },
+    {
+      "name": "button_x",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button X; 72 px touch target"
+    },
+    {
+      "name": "button_x_pressed",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button X, pressed"
+    },
+    {
+      "name": "button_y",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button Y; 72 px touch target"
+    },
+    {
+      "name": "button_y_pressed",
+      "category": "mobile",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 1,
+      "description": "Action button Y, pressed"
+    },
+    {
+      "name": "button_pause",
+      "category": "mobile",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "HUD pause button; 64 px touch target"
+    },
+    {
+      "name": "button_pause_pressed",
+      "category": "mobile",
+      "size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "description": "HUD pause button, pressed"
+    },
+    {
+      "name": "panel_iron",
+      "category": "panels",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "description": "Blackened iron window around a soot board, strap-hinge corners (9-slice); bone-coloured text"
+    },
+    {
+      "name": "panel_leather",
+      "category": "panels",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "description": "Iron window around a stitched leather board (9-slice; tile both middles, period 8 px)"
+    },
+    {
+      "name": "panel_parchment",
+      "category": "panels",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "description": "Iron window around stained parchment (9-slice); ink-coloured text"
+    },
+    {
+      "name": "tab_active",
+      "category": "tabs",
+      "size": [
+        128,
+        48
+      ],
+      "frames": 1,
+      "description": "Oxblood leather tab with stitching, selected: 8 px taller than the inactive tab (tile the middle, period 8 px)"
+    },
+    {
+      "name": "tab_inactive",
+      "category": "tabs",
+      "size": [
+        128,
+        48
+      ],
+      "frames": 1,
+      "description": "Worn brown leather tab, not selected"
+    },
+    {
+      "name": "toggle_off",
+      "category": "controls",
+      "size": [
+        80,
+        40
+      ],
+      "frames": 1,
+      "description": "Slide switch, off"
+    },
+    {
+      "name": "toggle_on",
+      "category": "controls",
+      "size": [
+        80,
+        40
+      ],
+      "frames": 1,
+      "description": "Slide switch, on (candle-lit groove)"
+    },
+    {
+      "name": "checkbox_off",
+      "category": "controls",
+      "size": [
+        40,
+        40
+      ],
+      "frames": 1,
+      "description": "Checkbox, off"
+    },
+    {
+      "name": "checkbox_on",
+      "category": "controls",
+      "size": [
+        40,
+        40
+      ],
+      "frames": 1,
+      "description": "Checkbox, on (bone check)"
+    },
+    {
+      "name": "slider_track",
+      "category": "controls",
+      "size": [
+        160,
+        24
+      ],
+      "frames": 1,
+      "description": "Slider track (empty)"
+    },
+    {
+      "name": "slider_fill",
+      "category": "controls",
+      "size": [
+        160,
+        24
+      ],
+      "frames": 1,
+      "description": "Slider fill (oxblood): same canvas as the track; crop or 3-slice it to the value"
+    },
+    {
+      "name": "slider_knob",
+      "category": "controls",
+      "size": [
+        40,
+        40
+      ],
+      "frames": 1,
+      "description": "Forged iron slider knob (a nail head turned on its corner, bone inlay): centre it on the end of the fill"
+    },
+    {
+      "name": "bar_frame",
+      "category": "bars",
+      "size": [
+        208,
+        32
+      ],
+      "frames": 1,
+      "description": "Iron casing around a cracked glass tube for health, mana, stamina and XP (3-slice; the cracks stay in the 40 px ends)"
+    },
+    {
+      "name": "bar_fill_health",
+      "category": "bars",
+      "size": [
+        208,
+        32
+      ],
+      "frames": 1,
+      "description": "Health liquid fill: same canvas as bar_frame; crop or 3-slice it to the value"
+    },
+    {
+      "name": "arrow_up",
+      "category": "arrows",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Arrow up"
+    },
+    {
+      "name": "arrow_right",
+      "category": "arrows",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Arrow right"
+    },
+    {
+      "name": "arrow_down",
+      "category": "arrows",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Arrow down"
+    },
+    {
+      "name": "arrow_left",
+      "category": "arrows",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Arrow left"
+    },
+    {
+      "name": "cursor_arrow",
+      "category": "arrows",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Iron pointer cursor; hotspot (5, 4)"
+    },
+    {
+      "name": "cursor_hand",
+      "category": "arrows",
+      "size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "description": "Gloved hand cursor; hotspot (13, 3)"
+    }
+  ],
+  "zip_root": "GothicSurvivalUi_Basic",
+  "files": [
+    "README.md",
+    "LICENSE.txt",
+    "metadata.json",
+    "preview.png",
+    "sprites/buttons/button_primary_normal.png",
+    "sprites/buttons/button_primary_hover.png",
+    "sprites/buttons/button_primary_pressed.png",
+    "sprites/buttons/button_primary_disabled.png",
+    "sprites/buttons/button_secondary_normal.png",
+    "sprites/buttons/button_secondary_hover.png",
+    "sprites/buttons/button_secondary_pressed.png",
+    "sprites/buttons/button_secondary_disabled.png",
+    "sprites/buttons/button_icon_normal.png",
+    "sprites/buttons/button_icon_hover.png",
+    "sprites/buttons/button_icon_pressed.png",
+    "sprites/buttons/button_icon_disabled.png",
+    "sprites/buttons/button_round_normal.png",
+    "sprites/buttons/button_round_hover.png",
+    "sprites/buttons/button_round_pressed.png",
+    "sprites/buttons/button_round_disabled.png",
+    "sprites/icons/heart.png",
+    "sprites/icons/heart_empty.png",
+    "sprites/icons/coin.png",
+    "sprites/icons/gem.png",
+    "sprites/icons/key.png",
+    "sprites/icons/star.png",
+    "sprites/icons/star_empty.png",
+    "sprites/icons/settings.png",
+    "sprites/icons/pause.png",
+    "sprites/icons/play.png",
+    "sprites/mobile/button_a.png",
+    "sprites/mobile/button_a_pressed.png",
+    "sprites/mobile/button_b.png",
+    "sprites/mobile/button_b_pressed.png",
+    "sprites/mobile/button_x.png",
+    "sprites/mobile/button_x_pressed.png",
+    "sprites/mobile/button_y.png",
+    "sprites/mobile/button_y_pressed.png",
+    "sprites/mobile/button_pause.png",
+    "sprites/mobile/button_pause_pressed.png",
+    "sprites/panels/panel_iron.png",
+    "sprites/panels/panel_leather.png",
+    "sprites/panels/panel_parchment.png",
+    "sprites/tabs/tab_active.png",
+    "sprites/tabs/tab_inactive.png",
+    "sprites/controls/toggle_off.png",
+    "sprites/controls/toggle_on.png",
+    "sprites/controls/checkbox_off.png",
+    "sprites/controls/checkbox_on.png",
+    "sprites/controls/slider_track.png",
+    "sprites/controls/slider_fill.png",
+    "sprites/controls/slider_knob.png",
+    "sprites/bars/bar_frame.png",
+    "sprites/bars/bar_fill_health.png",
+    "sprites/arrows/arrow_up.png",
+    "sprites/arrows/arrow_right.png",
+    "sprites/arrows/arrow_down.png",
+    "sprites/arrows/arrow_left.png",
+    "sprites/arrows/cursor_arrow.png",
+    "sprites/arrows/cursor_hand.png",
+    "sheets/buttons.png",
+    "sheets/buttons.json",
+    "sheets/icons.png",
+    "sheets/icons.json",
+    "sheets/mobile.png",
+    "sheets/mobile.json",
+    "sheets/panels.png",
+    "sheets/panels.json",
+    "sheets/tabs.png",
+    "sheets/tabs.json",
+    "sheets/controls.png",
+    "sheets/controls.json",
+    "sheets/bars.png",
+    "sheets/bars.json",
+    "sheets/arrows.png",
+    "sheets/arrows.json",
+    "x2/sprites/buttons/button_primary_normal.png",
+    "x2/sprites/buttons/button_primary_hover.png",
+    "x2/sprites/buttons/button_primary_pressed.png",
+    "x2/sprites/buttons/button_primary_disabled.png",
+    "x2/sprites/buttons/button_secondary_normal.png",
+    "x2/sprites/buttons/button_secondary_hover.png",
+    "x2/sprites/buttons/button_secondary_pressed.png",
+    "x2/sprites/buttons/button_secondary_disabled.png",
+    "x2/sprites/buttons/button_icon_normal.png",
+    "x2/sprites/buttons/button_icon_hover.png",
+    "x2/sprites/buttons/button_icon_pressed.png",
+    "x2/sprites/buttons/button_icon_disabled.png",
+    "x2/sprites/buttons/button_round_normal.png",
+    "x2/sprites/buttons/button_round_hover.png",
+    "x2/sprites/buttons/button_round_pressed.png",
+    "x2/sprites/buttons/button_round_disabled.png",
+    "x2/sprites/icons/heart.png",
+    "x2/sprites/icons/heart_empty.png",
+    "x2/sprites/icons/coin.png",
+    "x2/sprites/icons/gem.png",
+    "x2/sprites/icons/key.png",
+    "x2/sprites/icons/star.png",
+    "x2/sprites/icons/star_empty.png",
+    "x2/sprites/icons/settings.png",
+    "x2/sprites/icons/pause.png",
+    "x2/sprites/icons/play.png",
+    "x2/sprites/mobile/button_a.png",
+    "x2/sprites/mobile/button_a_pressed.png",
+    "x2/sprites/mobile/button_b.png",
+    "x2/sprites/mobile/button_b_pressed.png",
+    "x2/sprites/mobile/button_x.png",
+    "x2/sprites/mobile/button_x_pressed.png",
+    "x2/sprites/mobile/button_y.png",
+    "x2/sprites/mobile/button_y_pressed.png",
+    "x2/sprites/mobile/button_pause.png",
+    "x2/sprites/mobile/button_pause_pressed.png",
+    "x2/sprites/panels/panel_iron.png",
+    "x2/sprites/panels/panel_leather.png",
+    "x2/sprites/panels/panel_parchment.png",
+    "x2/sprites/tabs/tab_active.png",
+    "x2/sprites/tabs/tab_inactive.png",
+    "x2/sprites/controls/toggle_off.png",
+    "x2/sprites/controls/toggle_on.png",
+    "x2/sprites/controls/checkbox_off.png",
+    "x2/sprites/controls/checkbox_on.png",
+    "x2/sprites/controls/slider_track.png",
+    "x2/sprites/controls/slider_fill.png",
+    "x2/sprites/controls/slider_knob.png",
+    "x2/sprites/bars/bar_frame.png",
+    "x2/sprites/bars/bar_fill_health.png",
+    "x2/sprites/arrows/arrow_up.png",
+    "x2/sprites/arrows/arrow_right.png",
+    "x2/sprites/arrows/arrow_down.png",
+    "x2/sprites/arrows/arrow_left.png",
+    "x2/sprites/arrows/cursor_arrow.png",
+    "x2/sprites/arrows/cursor_hand.png",
+    "x2/sheets/buttons.png",
+    "x2/sheets/buttons.json",
+    "x2/sheets/icons.png",
+    "x2/sheets/icons.json",
+    "x2/sheets/mobile.png",
+    "x2/sheets/mobile.json",
+    "x2/sheets/panels.png",
+    "x2/sheets/panels.json",
+    "x2/sheets/tabs.png",
+    "x2/sheets/tabs.json",
+    "x2/sheets/controls.png",
+    "x2/sheets/controls.json",
+    "x2/sheets/bars.png",
+    "x2/sheets/bars.json",
+    "x2/sheets/arrows.png",
+    "x2/sheets/arrows.json",
+    "x4/sprites/buttons/button_primary_normal.png",
+    "x4/sprites/buttons/button_primary_hover.png",
+    "x4/sprites/buttons/button_primary_pressed.png",
+    "x4/sprites/buttons/button_primary_disabled.png",
+    "x4/sprites/buttons/button_secondary_normal.png",
+    "x4/sprites/buttons/button_secondary_hover.png",
+    "x4/sprites/buttons/button_secondary_pressed.png",
+    "x4/sprites/buttons/button_secondary_disabled.png",
+    "x4/sprites/buttons/button_icon_normal.png",
+    "x4/sprites/buttons/button_icon_hover.png",
+    "x4/sprites/buttons/button_icon_pressed.png",
+    "x4/sprites/buttons/button_icon_disabled.png",
+    "x4/sprites/buttons/button_round_normal.png",
+    "x4/sprites/buttons/button_round_hover.png",
+    "x4/sprites/buttons/button_round_pressed.png",
+    "x4/sprites/buttons/button_round_disabled.png",
+    "x4/sprites/icons/heart.png",
+    "x4/sprites/icons/heart_empty.png",
+    "x4/sprites/icons/coin.png",
+    "x4/sprites/icons/gem.png",
+    "x4/sprites/icons/key.png",
+    "x4/sprites/icons/star.png",
+    "x4/sprites/icons/star_empty.png",
+    "x4/sprites/icons/settings.png",
+    "x4/sprites/icons/pause.png",
+    "x4/sprites/icons/play.png",
+    "x4/sprites/mobile/button_a.png",
+    "x4/sprites/mobile/button_a_pressed.png",
+    "x4/sprites/mobile/button_b.png",
+    "x4/sprites/mobile/button_b_pressed.png",
+    "x4/sprites/mobile/button_x.png",
+    "x4/sprites/mobile/button_x_pressed.png",
+    "x4/sprites/mobile/button_y.png",
+    "x4/sprites/mobile/button_y_pressed.png",
+    "x4/sprites/mobile/button_pause.png",
+    "x4/sprites/mobile/button_pause_pressed.png",
+    "x4/sprites/panels/panel_iron.png",
+    "x4/sprites/panels/panel_leather.png",
+    "x4/sprites/panels/panel_parchment.png",
+    "x4/sprites/tabs/tab_active.png",
+    "x4/sprites/tabs/tab_inactive.png",
+    "x4/sprites/controls/toggle_off.png",
+    "x4/sprites/controls/toggle_on.png",
+    "x4/sprites/controls/checkbox_off.png",
+    "x4/sprites/controls/checkbox_on.png",
+    "x4/sprites/controls/slider_track.png",
+    "x4/sprites/controls/slider_fill.png",
+    "x4/sprites/controls/slider_knob.png",
+    "x4/sprites/bars/bar_frame.png",
+    "x4/sprites/bars/bar_fill_health.png",
+    "x4/sprites/arrows/arrow_up.png",
+    "x4/sprites/arrows/arrow_right.png",
+    "x4/sprites/arrows/arrow_down.png",
+    "x4/sprites/arrows/arrow_left.png",
+    "x4/sprites/arrows/cursor_arrow.png",
+    "x4/sprites/arrows/cursor_hand.png",
+    "x4/sheets/buttons.png",
+    "x4/sheets/buttons.json",
+    "x4/sheets/icons.png",
+    "x4/sheets/icons.json",
+    "x4/sheets/mobile.png",
+    "x4/sheets/mobile.json",
+    "x4/sheets/panels.png",
+    "x4/sheets/panels.json",
+    "x4/sheets/tabs.png",
+    "x4/sheets/tabs.json",
+    "x4/sheets/controls.png",
+    "x4/sheets/controls.json",
+    "x4/sheets/bars.png",
+    "x4/sheets/bars.json",
+    "x4/sheets/arrows.png",
+    "x4/sheets/arrows.json",
+    "extras/GUIDE.md",
+    "extras/fonts/GrenzeGotisch-OFL.txt",
+    "extras/nine_slice.json",
+    "extras/palette.gpl",
+    "extras/palette.png"
+  ],
+  "version": "1.1",
+  "created": "2026-10-30",
+  "license": {
+    "id": "cocotas-lab-asset-license-1.0",
+    "name": "Cocotas Lab Asset License 1.0",
+    "url": "https://cocotaslab.com/assets/license/",
+    "file": "LICENSE.txt"
+  },
+  "made_with": [
+    "procedural"
+  ],
+  "source_card": "COCO-133",
+  "paid": false,
+  "price": null,
+  "access": {
+    "tier": "free",
+    "requires": "email",
+    "watermark": "none: free Basic edition of a paid pack, clean zip"
+  },
+  "edition": "basic",
+  "parent": "coco-133-gothic-survival-ui",
+  "full_sprite_count": 255,
+  "variant": "clean"
+}

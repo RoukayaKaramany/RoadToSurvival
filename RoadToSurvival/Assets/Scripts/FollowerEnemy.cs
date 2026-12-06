@@ -83,9 +83,15 @@ public class FollowerEnemy : EnemyController
 
             if (Time.time >= nextHitTime && heightDifference < 1.5f)
             {
+                
                 playerStats.TakeDamage(damage);
                 nextHitTime = Time.time + timeBetweenHits;
             }
         }
     }
+    public void SetTarget(Transform target)
+{
+    player = target;
+    playerStats = target.GetComponent<PlayerStats>();
+}
 }

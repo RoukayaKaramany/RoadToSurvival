@@ -1,0 +1,39 @@
+{
+  "frames": {
+    "slot_empty": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "slot_hover": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "slot_selected": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 128,
+        "h": 128
+      }
+    }
+  },
+  "meta": {
+    "app": "Cocotas Lab Asset Factory",
+    "image": "slots.png",
+    "size": {
+      "w": 224,
+      "h": 384
+    },
+    "tile_size": 16,
+    "format": "RGBA8888",
+    "scale": 2
+  }
+}

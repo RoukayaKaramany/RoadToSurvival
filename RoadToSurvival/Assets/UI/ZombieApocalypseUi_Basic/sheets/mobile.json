@@ -1,0 +1,94 @@
+{
+  "frames": {
+    "button_a": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 72,
+        "h": 72
+      }
+    },
+    "button_a_pressed": {
+      "frame": {
+        "x": 72,
+        "y": 0,
+        "w": 72,
+        "h": 72
+      }
+    },
+    "button_b": {
+      "frame": {
+        "x": 144,
+        "y": 0,
+        "w": 72,
+        "h": 72
+      }
+    },
+    "button_b_pressed": {
+      "frame": {
+        "x": 0,
+        "y": 72,
+        "w": 72,
+        "h": 72
+      }
+    },
+    "button_x": {
+      "frame": {
+        "x": 72,
+        "y": 72,
+        "w": 72,
+        "h": 72
+      }
+    },
+    "button_x_pressed": {
+      "frame": {
+        "x": 144,
+        "y": 72,
+        "w": 72,
+        "h": 72
+      }
+    },
+    "button_y": {
+      "frame": {
+        "x": 0,
+        "y": 144,
+        "w": 72,
+        "h": 72
+      }
+    },
+    "button_y_pressed": {
+      "frame": {
+        "x": 72,
+        "y": 144,
+        "w": 72,
+        "h": 72
+      }
+    },
+    "button_pause": {
+      "frame": {
+        "x": 144,
+        "y": 144,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "button_pause_pressed": {
+      "frame": {
+        "x": 0,
+        "y": 216,
+        "w": 64,
+        "h": 64
+      }
+    }
+  },
+  "meta": {
+    "app": "Cocotas Lab Asset Factory",
+    "image": "mobile.png",
+    "size": {
+      "w": 224,
+      "h": 280
+    },
+    "tile_size": 8,
+    "format": "RGBA8888"
+  }
+}

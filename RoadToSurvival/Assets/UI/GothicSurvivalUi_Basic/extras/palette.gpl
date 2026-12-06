@@ -1,0 +1,99 @@
+GIMP Palette
+Name: Gothic Survival UI
+Columns: 5
+#
+ 18  10   8	ink
+ 95  89  87	ink_soft
+231 226 218	label
+102 104 107	iron_hi
+ 87  89  93	iron_light
+ 69  72  75	iron_base
+ 51  53  56	iron_shade
+ 34  36  37	iron_lip
+184 133 107	rust_hi
+176 111  77	rust_light
+157  91  56	rust_base
+132  70  43	rust_shade
+101  50  34	rust_lip
+ 89  73  65	leather_hi
+ 81  61  50	leather_light
+ 68  48  38	leather_base
+ 52  35  27	leather_shade
+ 33  21  16	leather_lip
+146  78  75	blood_hi
+140  56  54	blood_light
+124  37  38	blood_base
+ 95  27  31	blood_shade
+ 64  18  23	blood_lip
+241 239 235	bone_hi
+229 225 216	bone_light
+216 208 191	bone_base
+198 190 172	bone_shade
+180 172 156	bone_lip
+225 218 206	parchment_hi
+217 203 180	parchment_light
+206 187 157	parchment_base
+189 168 141	parchment_shade
+169 148 127	parchment_lip
+ 63  72  72	glass_hi
+ 51  62  62	glass_light
+ 40  51  51	glass_base
+ 29  37  38	glass_shade
+ 17  23  24	glass_lip
+ 43  41  40	soot_hi
+ 35  32  31	soot_light
+ 25  22  22	soot_base
+ 14  12  12	soot_shade
+  5   4   4	soot_lip
+245 232 211	candle_hi
+245 212 159	candle_light
+247 188  78	candle_base
+237 159  63	candle_shade
+216 132  65	candle_lip
+187 168 137	brass_hi
+174 150 109	brass_light
+155 130  87	brass_base
+135 106  72	brass_shade
+109  82  58	brass_lip
+211 212 213	silver_hi
+194 196 198	silver_light
+174 177 180	silver_base
+153 157 159	silver_shade
+134 137 139	silver_lip
+139 156 126	moss_hi
+119 140 102	moss_light
+100 122  82	moss_base
+ 77 100  66	moss_shade
+ 55  76  51	moss_lip
+202 204 163	bile_hi
+186 188 134	bile_light
+167 169 111	bile_base
+148 146  96	bile_shade
+126 121  83	bile_lip
+144 176 196	frost_hi
+118 160 186	frost_light
+ 96 141 168	frost_base
+ 79 117 143	frost_shade
+ 64  91 114	frost_lip
+134 110 161	violet_hi
+121  89 154	violet_light
+103  70 136	violet_base
+ 78  53 108	violet_shade
+ 51  37  74	violet_lip
+225 169 141	ember_hi
+238 135  78	ember_light
+224 108  34	ember_base
+197  84  27	ember_shade
+162  64  31	ember_lip
+130 111  97	wood_hi
+119  95  78	wood_light
+104  80  61	wood_base
+ 83  62  48	wood_shade
+ 61  44  35	wood_lip
+172 169 168	grey_hi
+156 152 151	grey_light
+137 133 131	grey_base
+116 112 111	grey_shade
+ 95  92  91	grey_lip
+248 242 221	candle_core
+174 194 195	crack_light

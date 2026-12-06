@@ -4,7 +4,10 @@ using UnityEngine;
 
 public class MedkitPickup : MonoBehaviour
 {
-    void OnTriggerEnter2D(Collider2D other)
+    public AudioClip MedicalKitPickUp;
+
+
+  void OnTriggerEnter2D(Collider2D other)
     {
         if (other.tag == "Player")
         {
@@ -13,6 +16,7 @@ public class MedkitPickup : MonoBehaviour
             if (playerStats.health < playerStats.maxHealth)
             {
                 playerStats.RestoreHealth();
+                AudioManager.Instance.PlayMusicSFX(MedicalKitPickUp);
                 Debug.Log("Medkit used! Health: " + playerStats.health.ToString());
                 Destroy(gameObject);
             }
