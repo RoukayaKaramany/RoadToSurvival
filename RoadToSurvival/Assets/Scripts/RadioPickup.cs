@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class RadioPickup : MonoBehaviour
 {
@@ -9,7 +10,8 @@ public class RadioPickup : MonoBehaviour
         if (other.tag == "Player")
         {
             Debug.Log("Radio picked up!");
-            Destroy(gameObject);
+            Debug.Log("Score: " + PlayerStats.score);
+            SceneManager.LoadScene(3);
         }
     }
 }

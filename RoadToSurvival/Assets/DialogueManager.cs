@@ -12,7 +12,7 @@ public class DialogueManager : MonoBehaviour
     public GameObject continueButton;
     public GameObject dialogueBox;
     public Rigidbody2D playerRB;
-
+    private PlayerController playerController;
     // Start is called before the first frame update
     void Start()
     {
@@ -30,7 +30,9 @@ public class DialogueManager : MonoBehaviour
     }
     public IEnumerator TypeDialogue(){
         dialogueBox.SetActive(true);
-        playerRB.constraints=RigidbodyConstraints2D.FreezePositionY;
+       playerRB.constraints = RigidbodyConstraints2D.FreezePositionX |
+                           RigidbodyConstraints2D.FreezePositionY |
+                           RigidbodyConstraints2D.FreezeRotation;
         foreach(char letter in dialogueSentences[index].ToCharArray()){
             textDisplay.text+= letter;
             yield return new WaitForSeconds(typingSpeed);
@@ -57,4 +59,22 @@ public class DialogueManager : MonoBehaviour
         playerRB.constraints=RigidbodyConstraints2D.FreezeRotation;
     }
    } 
+   public void SkipDialogue()
+{
+    StopAllCoroutines();
+
+    continueButton.SetActive(false);
+    textDisplay.text = "";
+    dialogueBox.SetActive(false);
+
+    this.dialogueSentences = null;
+    index = 0;
+
+    playerRB.constraints = RigidbodyConstraints2D.FreezeRotation;
+
+    if (playerController != null)
+    {
+        playerController.enabled = true;
+    }
+}
 }

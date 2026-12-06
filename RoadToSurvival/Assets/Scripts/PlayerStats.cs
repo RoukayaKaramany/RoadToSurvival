@@ -6,8 +6,8 @@ using UnityEngine.UI;
 using TMPro;
 public class PlayerStats : MonoBehaviour
 {
-    public int health = 3;
-    public int maxHealth = 3;
+    public int health = 120;
+    public int maxHealth = 120;
     public Image healthBar;
     public bool isDead = false;
 
@@ -96,7 +96,7 @@ public class PlayerStats : MonoBehaviour
 
     void UpdateHealthBar()
     {
-        healthBar.fillAmount = (float)health / maxHealth;
+        healthBar.fillAmount = health / 120f;
     }
 
     void Die()
