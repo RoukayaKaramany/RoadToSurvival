@@ -746,7 +746,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: Checkpoint - Stay Alive
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 363166364674558425, guid: cf7e9308add13c34ba427f8350913f50, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: cf7e9308add13c34ba427f8350913f50, type: 3}
 --- !u!1001 &512337678
 PrefabInstance:
@@ -1631,8 +1632,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: Checkpoint - Stay Alive (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 363166364674558425, guid: cf7e9308add13c34ba427f8350913f50, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: cf7e9308add13c34ba427f8350913f50, type: 3}
+--- !u!1 &1100946765 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 363166364674557989, guid: cf7e9308add13c34ba427f8350913f50, type: 3}
+  m_PrefabInstance: {fileID: 1100946764}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1100946766
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1100946765}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc23a2303a188254bbdab4ed1aafe654, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1147789215
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1780,7 +1799,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5987337166199444074, guid: e42f652bd4a5286478a6f053ffecc7ee, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.92
+      value: -3.14
       objectReference: {fileID: 0}
     - target: {fileID: 5987337166199444074, guid: e42f652bd4a5286478a6f053ffecc7ee, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2373,6 +2392,23 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 28
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1678793901 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 363166364674557989, guid: cf7e9308add13c34ba427f8350913f50, type: 3}
+  m_PrefabInstance: {fileID: 506214338}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1678793906
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1678793901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc23a2303a188254bbdab4ed1aafe654, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1709089098
 PrefabInstance:
   m_ObjectHideFlags: 0
