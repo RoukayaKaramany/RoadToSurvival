@@ -26,15 +26,20 @@ public class Dialogue : MonoBehaviour
     {
         if (dialogueBox.activeSelf && Input.GetKeyDown(skipKey))
         {
-            StopAllCoroutines(); 
-            continueButton.SetActive(false);
-            textDisplay.text = ""; 
-            dialogueBox.SetActive(false); 
-            this.dialogueSentences = null; 
-            index = 0; 
-            playerRB.constraints = RigidbodyConstraints2D.None;
-            playerRB.constraints = RigidbodyConstraints2D.FreezeRotation; 
+            SkipDialogue();
         }
+    }
+
+    public void SkipDialogue()
+    {
+        StopAllCoroutines(); 
+        continueButton.SetActive(false);
+        textDisplay.text = ""; 
+        dialogueBox.SetActive(false); 
+        this.dialogueSentences = null; 
+        index = 0; 
+        playerRB.constraints = RigidbodyConstraints2D.None;
+        playerRB.constraints = RigidbodyConstraints2D.FreezeRotation; 
     }
 
     public void SetSentences(string[] sentences) 
