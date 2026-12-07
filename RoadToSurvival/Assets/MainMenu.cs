@@ -20,6 +20,10 @@ public class MainMenu : MonoBehaviour
     }
 
     public void EnterOptions (){
-        SceneManager.LoadScene(1);
+        SceneManager.LoadScene(11);
+    }
+
+    public void ClickQuit(){
+        Application.Quit();
     }
 }

@@ -6,13 +6,13 @@ public class LevelManager2 : MonoBehaviour
 {
     public GameObject currentCheckpoint;
     private Vector3 startPosition;
-
+    public WeaponMode currentWeaponMode;
     void Start()
     {
         currentCheckpoint = null;
 
-        startPosition = GameObject.FindGameObjectWithTag("Player")
-                        .transform.position;
+        startPosition = GameObject.FindGameObjectWithTag("Player").transform.position;
+        setWeaponMode();
     }
 
     public void RespawnPlayer()
@@ -34,7 +34,20 @@ public class LevelManager2 : MonoBehaviour
         }
         else if (player.GetComponent<PlayerStats2>() != null)
         {
-            player.GetComponent<PlayerStats>().ComeBackToLife();
+            player.GetComponent<PlayerStats2>().ComeBackToLife();
         }
+    }
+    public void setWeaponMode()
+    {
+        PlayerController2 player = FindObjectOfType<PlayerController2>();
+        if (player != null)
+        {
+            player.SetWeaponMode(currentWeaponMode);
+        }
+    }
+    public enum WeaponMode
+    {
+        Bat,
+        Gun
     }
 }

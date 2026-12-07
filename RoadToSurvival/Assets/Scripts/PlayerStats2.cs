@@ -38,9 +38,9 @@ public class PlayerStats2 : MonoBehaviour
     public static int carParts = 0;
     public TextMeshProUGUI carPartsUI;
 
-    public AudioSource audioSource;
+    /*public AudioSource audioSource;
     public AudioClip damageSound;
-    public AudioClip gameOverSound;
+    public AudioClip gameOverSound;*/
 
     void Start()
     {
@@ -106,7 +106,7 @@ public class PlayerStats2 : MonoBehaviour
             }
         }
 
-        audioSource.PlayOneShot(damageSound);
+        //audioSource.PlayOneShot(damageSound);
     }
 
     public void RestoreHealth()
@@ -149,7 +149,7 @@ public class PlayerStats2 : MonoBehaviour
     else
     {
         Debug.Log("GameOver");
-        audioSource.PlayOneShot(gameOverSound);
+        //audioSource.PlayOneShot(gameOverSound);
         NavigationController.SetRetryScene(SceneManager.GetActiveScene().buildIndex);
         SceneManager.LoadScene("GameOver");
 
