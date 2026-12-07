@@ -150,7 +150,8 @@ public class PlayerStats2 : MonoBehaviour
     {
         Debug.Log("GameOver");
         audioSource.PlayOneShot(gameOverSound);
-        SceneManager.LoadScene(3);
+        NavigationController.SetRetryScene(SceneManager.GetActiveScene().buildIndex);
+        SceneManager.LoadScene("GameOver");
 
     }
 }

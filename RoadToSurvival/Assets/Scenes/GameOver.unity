@@ -1100,7 +1100,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1788034377}
         m_TargetAssemblyTypeName: NavigationController, Assembly-CSharp
-        m_MethodName: onClickStart
+        m_MethodName: onClickRetry
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

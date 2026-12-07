@@ -4,6 +4,12 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 public class NavigationController : MonoBehaviour
 {
+    private static int retrySceneIndex = 1;
+
+    public static void SetRetryScene(int sceneBuildIndex)
+    {
+        retrySceneIndex = sceneBuildIndex;
+    }
     // Start is called before the first frame update
     void Start()
     {
@@ -16,8 +22,9 @@ public class NavigationController : MonoBehaviour
         
     }
 
-    public void onClickStart(){
-        SceneManager.LoadScene(1);
+
+    public void onClickRetry(){
+        SceneManager.LoadScene(retrySceneIndex);
     }
 
     public void onClickQuit(){
