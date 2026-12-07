@@ -850,7 +850,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5085453034257337690, guid: d4936a20bbdab93418275cc4111b6c70, type: 3}
       propertyPath: m_Name
-      value: Supplies - Water and Snacks
+      value: Supplies2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d4936a20bbdab93418275cc4111b6c70, type: 3}
@@ -2167,7 +2167,7 @@ GameObject:
   - component: {fileID: 900000513}
   - component: {fileID: 900000514}
   m_Layer: 0
-  m_Name: Checkpoint - Supermarket Entrance
+  m_Name: Checkpoint2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2490,7 +2490,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5085453034257337690, guid: d4936a20bbdab93418275cc4111b6c70, type: 3}
       propertyPath: m_Name
-      value: Supplies - Canned Food
+      value: Supplies3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d4936a20bbdab93418275cc4111b6c70, type: 3}
@@ -4710,7 +4710,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5085453034257337690, guid: d4936a20bbdab93418275cc4111b6c70, type: 3}
       propertyPath: m_Name
-      value: Supplies - Bread
+      value: Supplies1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d4936a20bbdab93418275cc4111b6c70, type: 3}
