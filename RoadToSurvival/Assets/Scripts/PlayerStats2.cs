@@ -11,12 +11,11 @@ public class PlayerStats2 : MonoBehaviour
     public int health = 120;
     public static int lives=3;
     public int maxHealth = 120;
-    public static int score = 0;
-    /*public static int score
+    public static int score
     {
         get { return PlayerStats.score; }
         set { PlayerStats.score = value; }
-    }*/
+    }
     public Image healthBar;
     public bool isDead = false;
 

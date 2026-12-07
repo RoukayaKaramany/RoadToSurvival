@@ -49,7 +49,7 @@ public class Dialogue_5 : MonoBehaviour
     if (playerAnim != null)
     {
         playerAnim.SetFloat("Speed", 0);
-        playerAnim.Play("AtlasGun_Idle");
+        playerAnim.Play("Idle");
     }
 
     foreach (char letter in dialogueSentences[index].ToCharArray())

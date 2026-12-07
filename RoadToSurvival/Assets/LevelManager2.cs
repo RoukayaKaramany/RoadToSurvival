@@ -32,9 +32,9 @@ public class LevelManager2 : MonoBehaviour
         {
             player.GetComponent<PlayerStats2>().ComeBackToLife();
         }
-        else if (player.GetComponent<PlayerStats>() != null)
+        else if (player.GetComponent<PlayerStats2>() != null)
         {
-            player.GetComponent<PlayerStats>().ComeBackToLife();
+            player.GetComponent<PlayerStats2>().ComeBackToLife();
         }
     }
 }

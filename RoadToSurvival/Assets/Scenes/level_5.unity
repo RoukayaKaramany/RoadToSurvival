@@ -534,7 +534,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 116101189}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.06, y: -3.66, z: 0}
+  m_LocalPosition: {x: 2.36, y: -3.98, z: 0}
   m_LocalScale: {x: 1.5, y: 1.5, z: 2.0185184}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -862,7 +862,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 119982289}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 73, y: 0.14, z: 0}
+  m_LocalPosition: {x: 72.68, y: -0.28, z: 0}
   m_LocalScale: {x: 0.3743, y: 0.3866, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2186,11 +2186,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7990094292731158501, guid: 4768e10ae96cfe14687282576fe28b1c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 70.95
+      value: 68.48
       objectReference: {fileID: 0}
     - target: {fileID: 7990094292731158501, guid: 4768e10ae96cfe14687282576fe28b1c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.69
+      value: -3.74
       objectReference: {fileID: 0}
     - target: {fileID: 7990094292731158501, guid: 4768e10ae96cfe14687282576fe28b1c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3146,6 +3146,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 116101192}
     - target: {fileID: 8777094170228474576, guid: 4768e10ae96cfe14687282576fe28b1c, type: 3}
+      propertyPath: chaseRange
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 8777094170228474576, guid: 4768e10ae96cfe14687282576fe28b1c, type: 3}
       propertyPath: spriteRenderer
       value: 
       objectReference: {fileID: 147778882424740481}
@@ -3486,8 +3490,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 997010157}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 73.48, y: -1.88, z: 0}
-  m_LocalScale: {x: 2.3988817, y: 2.3917615, z: 2.2251012}
+  m_LocalPosition: {x: 73.2432, y: -2.1432, z: 0}
+  m_LocalScale: {x: 2.2705414, y: 2.0839417, z: 2.2251012}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -4656,7 +4660,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 179aba7494979a74995e3397cfc042bb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  dialogueManager: {fileID: 0}
+  dialogueManager: {fileID: 719069143}
   firstCheckpoint: {fileID: 1694688758}
   audioSource: {fileID: 1627393297}
   winningSound: {fileID: 8300000, guid: cf9e46c1c202fcc43a32ca1213993077, type: 3}

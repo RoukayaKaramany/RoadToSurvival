@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class CarPartsCheckpoint : MonoBehaviour
 {
-    public Dialogue dialogueManager;
+    public Dialogue_5 dialogueManager;
     public Transform firstCheckpoint;
     public AudioSource audioSource;
     public AudioClip winningSound;
