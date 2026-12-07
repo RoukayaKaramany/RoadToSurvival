@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
-using UnityEngine.SceneManagement;
+
 
 public class PlayerStats2 : MonoBehaviour
 {
@@ -150,7 +150,8 @@ public class PlayerStats2 : MonoBehaviour
     {
         Debug.Log("GameOver");
         audioSource.PlayOneShot(gameOverSound);
-        SceneManager.LoadScene(3);
+        NavigationController.SetRetryScene(SceneManager.GetActiveScene().buildIndex);
+        SceneManager.LoadScene("GameOver");
 
     }
 }

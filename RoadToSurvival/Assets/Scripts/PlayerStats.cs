@@ -123,9 +123,10 @@ public class PlayerStats : MonoBehaviour
         {
             levelManager.RespawnPlayer();
         }
-        else
+        else if (levelManager.currentCheckpoint == null)    
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            NavigationController.SetRetryScene(SceneManager.GetActiveScene().buildIndex);
+            SceneManager.LoadScene("GameOver");
         }
     }
 

@@ -5,7 +5,7 @@ using UnityEngine;
 public class Collectable : MonoBehaviour
 {
    public AudioClip coin;
- // Start is called before the first frame update
+
     void OnTriggerEnter2D(Collider2D other){
         if (other.tag=="Player"){
             PlayerStats.score++;
@@ -19,7 +19,7 @@ public class Collectable : MonoBehaviour
         
     }
 
-    // Update is called once per frame
+  
     void Update()
     {
         
