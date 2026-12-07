@@ -29,4 +29,13 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/FinalLevel.unity
     guid: f1e50e707e942874f97e275396131a75
+  - enabled: 1
+    path: Assets/Scenes/Cutscene 1 Intro.unity
+    guid: 2de95dddae9d41aaa8107914842c47cd
+  - enabled: 1
+    path: Assets/Scenes/Cutscene 2 Alice.unity
+    guid: db22bdb519994123aa140a1c9fbc65ac
+  - enabled: 1
+    path: Assets/Scenes/Cutscene 3 Train.unity
+    guid: e7ce2b24064546d99cf6572dca10ed5c
   m_configObjects: {}
