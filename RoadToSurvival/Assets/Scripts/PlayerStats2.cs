@@ -4,14 +4,14 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
-using UnityEngine.SceneManagement;
+
 
 public class PlayerStats2 : MonoBehaviour
 {
     public int health = 120;
     public static int lives=3;
     public int maxHealth = 120;
-    public static int score
+    public static int score 
     {
         get { return PlayerStats.score; }
         set { PlayerStats.score = value; }
@@ -38,9 +38,9 @@ public class PlayerStats2 : MonoBehaviour
     public static int carParts = 0;
     public TextMeshProUGUI carPartsUI;
 
-    public AudioSource audioSource;
+    /*public AudioSource audioSource;
     public AudioClip damageSound;
-    public AudioClip gameOverSound;
+    public AudioClip gameOverSound;*/
 
     void Start()
     {
@@ -106,7 +106,7 @@ public class PlayerStats2 : MonoBehaviour
             }
         }
 
-        audioSource.PlayOneShot(damageSound);
+        //audioSource.PlayOneShot(damageSound);
     }
 
     public void RestoreHealth()
@@ -149,8 +149,9 @@ public class PlayerStats2 : MonoBehaviour
     else
     {
         Debug.Log("GameOver");
-        audioSource.PlayOneShot(gameOverSound);
-        SceneManager.LoadScene(3);
+        //audioSource.PlayOneShot(gameOverSound);
+        NavigationController.SetRetryScene(SceneManager.GetActiveScene().buildIndex);
+        SceneManager.LoadScene("GameOver");
 
     }
 }

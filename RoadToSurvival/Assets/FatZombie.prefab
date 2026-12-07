@@ -212,7 +212,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   maxSpeed: 2
-  damage: 50
+  damage: 12
   health: 100
   spriteRenderer: {fileID: 147778882874820605}
   player: {fileID: 0}

@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-public class NavigationController : MonoBehaviour
+public class MainMenu : MonoBehaviour
 {
     // Start is called before the first frame update
     void Start()
@@ -15,12 +15,15 @@ public class NavigationController : MonoBehaviour
     {
         
     }
-
-    public void onClickStart(){
+    public void PlayGame (){
         SceneManager.LoadScene(1);
     }
 
-    public void onClickQuit(){
+    public void EnterOptions (){
+        SceneManager.LoadScene(11);
+    }
+
+    public void ClickQuit(){
         Application.Quit();
     }
 }

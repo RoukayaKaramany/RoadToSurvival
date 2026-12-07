@@ -4,121 +4,122 @@ using UnityEngine;
 
 public class PlayerController2 : MonoBehaviour
 {
-    public float movespeed;
-    public float jumpheight;
-    public KeyCode SpaceBar;
-     public KeyCode attackKey;
+ public float moveSpeed;
+    public float jumpHeight;
+    public KeyCode moveLeftKey;
+    public KeyCode moveRightKey;
+    public KeyCode jumpKey;
+    public KeyCode attackKey;
 
-    public KeyCode L;
-    public KeyCode R;
-
-    public Transform groundcheck;
-    public float groundcheckradius;
+    public Transform groundCheck;
+    public float groundCheckRadius;
     public LayerMask whatIsGround;
-    public bool grounded;
-
-    public Collider2D GunHitbox;
-    public float GunSwingTime;
+    private bool isGrounded;
+     
+    public Collider2D batHitbox;
+    public float batSwingTime;
     public float timeBetweenAttacks;
     private float nextAttackTime;
 
-    private Animator anim;
+    private Animator animator;
     private Rigidbody2D rigidBody;
-    private SpriteRenderer spriteRenderer;
-
-    public AudioSource audioSource;
-    public AudioClip shootingSound;
-    public AudioClip jumpSound;
-
+    public SpriteRenderer spriteRenderer;
+    public LevelManager2.WeaponMode currentWeaponMode;
+    public Transform shootingPoint;
+    public GameObject bullet;
+    public AudioClip ShootingSound;
+    
+    
     void Start()
     {
-        anim= GetComponent<Animator>();
+        animator = GetComponent<Animator>();
         rigidBody = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
-        audioSource = GetComponent<AudioSource>();
-        GunHitbox.enabled = false;
+       
+
+}
+    
+
+    void FixedUpdate()
+    {
+        isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, whatIsGround);
     }
 
-    // Update is called once per frame
     void Update()
     {
-      if(Input.GetKeyDown(SpaceBar) && grounded){
-        Jump();
-
-        if(audioSource != null && jumpSound != null)
+        if (Input.GetKeyDown(jumpKey) && isGrounded)
         {
-            audioSource.PlayOneShot(jumpSound);
-        }
-}
-
-       if(Input.GetKey(L)){
-        GetComponent<Rigidbody2D>().velocity = new Vector2(-movespeed,GetComponent<Rigidbody2D>().velocity.y);
-
-        if (GetComponent<SpriteRenderer>()!=null){
-            GetComponent<SpriteRenderer>().flipX=true;
+            Jump();
         }
 
-      }
-
-      anim.SetFloat("Speed",Mathf.Abs(GetComponent<Rigidbody2D>().velocity.x));
-
-       if(Input.GetKey(R)){
-         GetComponent<Rigidbody2D>().velocity = new Vector2(movespeed,GetComponent<Rigidbody2D>().velocity.y);
-
-          if (GetComponent<SpriteRenderer>()!=null){
-            GetComponent<SpriteRenderer>().flipX=false;
+        if (Input.GetKey(moveLeftKey))
+        {
+            rigidBody.velocity = new Vector2(-moveSpeed, rigidBody.velocity.y);
+            spriteRenderer.flipX = true;
         }
-      }
-      anim.SetFloat("Height", GetComponent<Rigidbody2D>().velocity.y);
-      anim.SetBool("Grounded", grounded);
+        else if (Input.GetKey(moveRightKey))
+        {
+            rigidBody.velocity = new Vector2(moveSpeed, rigidBody.velocity.y);
+            spriteRenderer.flipX = false;
+        }
+        else
+        {
+            rigidBody.velocity = new Vector2(0, rigidBody.velocity.y);
+        }
 
-       if (Input.GetKeyDown(attackKey) && Time.time >= nextAttackTime)
+        if (Input.GetKeyDown(attackKey) && Time.time >= nextAttackTime)
         {
             Attack();
         }
 
-       
+
+        animator.SetFloat("Speed", Mathf.Abs(rigidBody.velocity.x));
+        animator.SetFloat("Height", rigidBody.velocity.y);
+        animator.SetBool("Grounded", isGrounded);
+
     }
 
-     void Jump(){
-         GetComponent<Rigidbody2D>().velocity = new Vector2(GetComponent<Rigidbody2D>().velocity.x, jumpheight);
-    }
-
-    void FixedUpdate(){
-        grounded = Physics2D.OverlapCircle(groundcheck.position, groundcheckradius,whatIsGround);
+    void Jump()
+    {
+        rigidBody.velocity = new Vector2(rigidBody.velocity.x, jumpHeight);
     }
 
     void Attack()
-{
-    Debug.Log("Attack function called");
-
-    nextAttackTime = Time.time + timeBetweenAttacks;
-    anim.SetTrigger("Attack");
-
-    Vector3 hitboxPosition = GunHitbox.transform.localPosition;
-
-    if (spriteRenderer.flipX == true)
     {
-        hitboxPosition.x = -Mathf.Abs(hitboxPosition.x);
-    }
-    else
-    {
-        hitboxPosition.x = Mathf.Abs(hitboxPosition.x);
-    }
+        if(currentWeaponMode == LevelManager2.WeaponMode.Bat){
+        nextAttackTime = Time.time + timeBetweenAttacks;
+        animator.SetTrigger("Attack");
 
-    GunHitbox.transform.localPosition = hitboxPosition;
+        Vector3 hitboxPosition = batHitbox.transform.localPosition;
+        if (spriteRenderer.flipX == true)
+        {
+            hitboxPosition.x = -Mathf.Abs(hitboxPosition.x);
+        }
+        else
+        {
+            hitboxPosition.x = Mathf.Abs(hitboxPosition.x);
+        }
+        batHitbox.transform.localPosition = hitboxPosition;
 
-    GunHitbox.enabled = true;
-    Invoke("EndAttack", GunSwingTime);
+        batHitbox.enabled = true;
+        Invoke("EndAttack", batSwingTime);}
 
-    if(audioSource != null && shootingSound != null)
-    {
-        audioSource.PlayOneShot(shootingSound);
+        if(currentWeaponMode == LevelManager2.WeaponMode.Gun){
+            nextAttackTime = Time.time + timeBetweenAttacks;
+            animator.SetTrigger("Attack");
+            Instantiate(bullet, shootingPoint.position, shootingPoint.rotation);
+         AudioManager.Instance.PlayMusicSFX(ShootingSound);
+        }
     }
-}
 
     void EndAttack()
     {
-        GunHitbox.enabled = false;
+        batHitbox.enabled = false;
+    }
+
+
+    public void SetWeaponMode(LevelManager2.WeaponMode mode)
+    {
+        currentWeaponMode = mode;
     }
 }

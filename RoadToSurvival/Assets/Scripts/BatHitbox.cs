@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class BatHitbox : MonoBehaviour
 {
-    public int damage = 1;
+    public int damage = 40;
 
     void OnTriggerEnter2D(Collider2D other)
     {

@@ -18,6 +18,8 @@ public class PlayerStats : MonoBehaviour
     private float immunityTime = 0f;
     public float immunityDuration = 1f;
 
+    public bool isTalking = false;
+
     public float respawnDelay = 2f;
 
     private SpriteRenderer spriteRenderer;
@@ -65,7 +67,7 @@ public class PlayerStats : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
-        if (isImmune == false && isDead == false)
+        if (isImmune == false && isDead == false && isTalking == false)
         {
             health = health - damage;
             if (health < 0)
@@ -121,9 +123,10 @@ public class PlayerStats : MonoBehaviour
         {
             levelManager.RespawnPlayer();
         }
-        else
+        else if (levelManager.currentCheckpoint == null)    
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            NavigationController.SetRetryScene(SceneManager.GetActiveScene().buildIndex);
+            SceneManager.LoadScene("GameOver");
         }
     }
 
