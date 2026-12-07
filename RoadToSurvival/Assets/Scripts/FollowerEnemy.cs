@@ -20,11 +20,31 @@ public class FollowerEnemy : EnemyController
         spriteRenderer = GetComponent<SpriteRenderer>();
         rigidBody = GetComponent<Rigidbody2D>();
         zombie = GetComponent<ZombieController>();
-        playerStats = player.GetComponent<PlayerStats>();
+
+        if (player == null)
+        {
+            GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
+            if (playerObject != null)
+                SetTarget(playerObject.transform);
+        }
+        else
+        {
+            SetTarget(player);
+        }
     }
 
     void FixedUpdate()
     {
+        if (player == null || playerStats == null)
+        {
+            GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
+            if (playerObject != null)
+                SetTarget(playerObject.transform);
+
+            if (player == null || playerStats == null)
+                return;
+        }
+
         if (zombie.isDead == true)
         {
             zombie.isAttacking = false;
@@ -79,7 +99,7 @@ public class FollowerEnemy : EnemyController
                 nextHitTime = Time.time + firstHitDelay;
             }
 
-            if (Time.time >= nextHitTime && heightDifference < 1.5f)
+            if (Time.time >= nextHitTime && heightDifference < 2f)
             {
                 
                 playerStats.TakeDamage(damage);
@@ -88,8 +108,8 @@ public class FollowerEnemy : EnemyController
         }
     }
     public void SetTarget(Transform target)
-{
-    player = target;
-    playerStats = target.GetComponent<PlayerStats>();
-}
+    {
+        player = target;
+        playerStats = target != null ? target.GetComponent<PlayerStats>() : null;
+    }
 }

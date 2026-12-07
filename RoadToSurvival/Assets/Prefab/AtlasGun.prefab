@@ -169,7 +169,7 @@ BoxCollider2D:
   m_Offset: {x: 0.03498733, y: 0.92701554}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.41908082, y: 0.12987259}
+    pivot: {x: 0.5, y: 0}
     oldSize: {x: 1.1701463, y: 2.03}
     newSize: {x: 1.1701463, y: 2.03}
     adaptiveTilingThreshold: 0.5
@@ -225,7 +225,7 @@ MonoBehaviour:
     m_Bits: 8
   batHitbox: {fileID: 0}
   batSwingTime: 0
-  timeBetweenAttacks: 0
+  timeBetweenAttacks: 0.5
   spriteRenderer: {fileID: 0}
   currentWeaponMode: 1
   shootingPoint: {fileID: 5987337165963967729}
@@ -250,6 +250,7 @@ MonoBehaviour:
   flickerDuration: 0.1
   isImmune: 0
   immunityDuration: 1
+  isTalking: 0
   respawnDelay: 2
   scoreUI: {fileID: 0}
 --- !u!95 &5987337166199444066

@@ -18,6 +18,8 @@ public class PlayerStats : MonoBehaviour
     private float immunityTime = 0f;
     public float immunityDuration = 1f;
 
+    public bool isTalking = false;
+
     public float respawnDelay = 2f;
 
     private SpriteRenderer spriteRenderer;
@@ -65,7 +67,7 @@ public class PlayerStats : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
-        if (isImmune == false && isDead == false)
+        if (isImmune == false && isDead == false && isTalking == false)
         {
             health = health - damage;
             if (health < 0)
@@ -138,4 +140,21 @@ public class PlayerStats : MonoBehaviour
         isImmune = true;
         immunityTime = 0f;
     }
+
+
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Fire"))
+        {
+            TakeDamage(20);
+            Debug.Log("Atlas touched fire! -20 HP");
+        }
+
+        else if (other.CompareTag("BrokenGlass"))
+        {
+            TakeDamage(10);
+            Debug.Log("Atlas touched broken glass! -10 HP");
+        }
+    }
+
 }

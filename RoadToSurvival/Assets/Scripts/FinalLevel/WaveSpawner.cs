@@ -29,44 +29,41 @@ public class WaveSpawner : MonoBehaviour
 
             List<ZombieController> spawnedZombies = new List<ZombieController>();
 
-            foreach (EnemySpawnGroup group in wave.enemyGroups)
+            foreach (EnemySpawn spawn in wave.enemies)
             {
-                if (group.enemyPrefab == null || group.spawnPoint == null)
+                if (spawn.delayBeforeSpawn > 0f)
+                    yield return new WaitForSeconds(spawn.delayBeforeSpawn);
+
+                if (spawn.enemyPrefab == null || spawn.spawnPoint == null)
                 {
                     Debug.LogError(
-                        "WaveSpawner: Assign an enemy prefab and spawn point to every spawn group.",
+                        "WaveSpawner: Assign an enemy prefab and spawn point to every enemy entry.",
                         this
                     );
                     continue;
                 }
 
-                for (int i = 0; i < group.enemyCount; i++)
+                GameObject enemy = Instantiate(
+                    spawn.enemyPrefab,
+                    spawn.spawnPoint.position,
+                    Quaternion.identity
+                );
+
+                FollowerEnemy follower = enemy.GetComponent<FollowerEnemy>();
+                ZombieController zombie = enemy.GetComponent<ZombieController>();
+
+                if (follower == null || zombie == null)
                 {
-                    GameObject enemy = Instantiate(
-                        group.enemyPrefab,
-                        group.spawnPoint.position,
-                        Quaternion.identity
+                    Debug.LogError(
+                        "Each enemy prefab needs FollowerEnemy and ZombieController components.",
+                        enemy
                     );
-
-                    FollowerEnemy follower = enemy.GetComponent<FollowerEnemy>();
-                    ZombieController zombie = enemy.GetComponent<ZombieController>();
-
-                    if (follower == null || zombie == null)
-                    {
-                        Debug.LogError(
-                            "Each enemy prefab needs FollowerEnemy and ZombieController components.",
-                            enemy
-                        );
-                        Destroy(enemy);
-                        continue;
-                    }
-
-                    follower.player = player;
-                    spawnedZombies.Add(zombie);
-
-                    if (i < group.enemyCount - 1 && group.timeBetweenSpawns > 0f)
-                        yield return new WaitForSeconds(group.timeBetweenSpawns);
+                    Destroy(enemy);
+                    continue;
                 }
+
+                follower.SetTarget(player);
+                spawnedZombies.Add(zombie);
             }
 
             yield return new WaitUntil(() => AllZombiesAreDead(spawnedZombies));
@@ -91,14 +88,13 @@ public class WaveSpawner : MonoBehaviour
 public class Wave
 {
     public float delayBeforeWave = 2f;
-    public EnemySpawnGroup[] enemyGroups;
+    public EnemySpawn[] enemies;
 }
 
 [System.Serializable]
-public class EnemySpawnGroup
+public class EnemySpawn
 {
     public GameObject enemyPrefab;
-    public int enemyCount = 3;
     public Transform spawnPoint;
-    public float timeBetweenSpawns = 1f;
+    public float delayBeforeSpawn;
 }

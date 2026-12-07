@@ -2774,7 +2774,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 900000510}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56fe6071549145ca95e361d298e1f25b, type: 3}
+  m_Script: {fileID: 11500000, guid: cc23a2303a188254bbdab4ed1aafe654, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &955295213
@@ -4899,12 +4899,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   health: 120
-  maxHealth: 3
+  maxHealth: 120
   healthBar: {fileID: 752642338}
   isDead: 0
   flickerDuration: 0.1
   isImmune: 0
   immunityDuration: 1
+  isTalking: 0
   respawnDelay: 2
   scoreUI: {fileID: 1950779714}
 --- !u!61 &2085392556
@@ -4945,7 +4946,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb3b58016e5944e7bc69f82647625ef9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 1
+  damage: 40
 --- !u!114 &2085392558
 MonoBehaviour:
   m_ObjectHideFlags: 0

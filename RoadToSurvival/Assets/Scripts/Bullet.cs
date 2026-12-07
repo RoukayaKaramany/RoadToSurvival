@@ -10,7 +10,7 @@ public class Bullet : MonoBehaviour
     private Rigidbody2D rb;
     private SpriteRenderer sr;
     private float timer = 0;
-    private float lifeTime = 2;
+    private float lifeTime = 1;
     
     void Start()
     {
