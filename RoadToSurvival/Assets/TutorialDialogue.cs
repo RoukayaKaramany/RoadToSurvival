@@ -26,7 +26,7 @@ public class TutorialDialogue : MonoBehaviour
 
                 "Survival Tip: Keep moving, avoid zombie attacks, and collect medical kits to restore your health.",
 
-                "You're ready! Fight your way through the apocalypse and survive. Good luck, Atlas!"
+                "You're ready! Fight your way through the apocalypse and survive.","Go down the road the supermarket is near, Good luck, Atlas!"
             };
 
             dialogueManager.SetSentences(dialogue);

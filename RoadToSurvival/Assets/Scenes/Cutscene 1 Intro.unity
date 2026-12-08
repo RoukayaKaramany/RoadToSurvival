@@ -156,7 +156,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   videoPlayer: {fileID: 1795668592}
-  nextLevel: 1
+  nextLevel: 2
 --- !u!328 &1795668592
 VideoPlayer:
   m_ObjectHideFlags: 0
@@ -178,7 +178,8 @@ VideoPlayer:
   m_DataSource: 0
   m_PlaybackSpeed: 1
   m_AudioOutputMode: 2
-  m_TargetAudioSources: []
+  m_TargetAudioSources:
+  - {fileID: 0}
   m_DirectAudioVolumes:
   - 1
   m_Url: 

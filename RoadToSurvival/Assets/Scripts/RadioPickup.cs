@@ -10,7 +10,8 @@ public class RadioPickup : MonoBehaviour
     private int scoreAtStart;
     private bool radioTaken = false;
     private PlayerStats playerStats;
-
+    public AudioSource audioSource;
+    public AudioClip winningSound;
     void Start()
     {
         scoreAtStart = PlayerStats.score;
@@ -24,6 +25,7 @@ public class RadioPickup : MonoBehaviour
 
             if (radioTaken == true)
             {
+                audioSource.PlayOneShot(winningSound);
                 SceneManager.LoadScene(5);
             }
         }

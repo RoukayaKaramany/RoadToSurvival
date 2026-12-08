@@ -15,6 +15,9 @@ public class FollowerEnemy : EnemyController
     private PlayerStats playerStats;
     private float nextHitTime;
 
+    public AudioSource audioSource;
+    public AudioClip zombieAttackSound;
+
     void Start()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
@@ -105,7 +108,8 @@ public class FollowerEnemy : EnemyController
                 playerStats.TakeDamage(damage);
                 nextHitTime = Time.time + timeBetweenHits;
             }
-        }
+        }audioSource.PlayOneShot(zombieAttackSound);
+
     }
     public void SetTarget(Transform target)
     {

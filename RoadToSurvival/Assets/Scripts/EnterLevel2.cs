@@ -6,6 +6,8 @@ using UnityEngine.SceneManagement;
 public class EnterLevel2 : MonoBehaviour
 {
     public int suppliesNeeded = 3;
+    public AudioSource audioSource;
+    public AudioClip winningSound;
 
     void Start()
     {
@@ -17,7 +19,8 @@ public class EnterLevel2 : MonoBehaviour
     {
         if (other.tag == "Player" && SupplyPickup.collected >= suppliesNeeded)
         {
-            SceneManager.LoadScene(2); 
+            audioSource.PlayOneShot(winningSound);
+            SceneManager.LoadScene(4); 
            
         }
         else if (other.tag == "Player")

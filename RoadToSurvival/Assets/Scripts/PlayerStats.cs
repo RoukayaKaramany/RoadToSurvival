@@ -29,6 +29,9 @@ public class PlayerStats : MonoBehaviour
     public TextMeshProUGUI scoreUI;
     public static int score;
 
+    public AudioSource audioSource;
+    public AudioClip damageSound;
+    public AudioClip gameOverSound;
     void Start()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
@@ -88,6 +91,8 @@ public class PlayerStats : MonoBehaviour
                 immunityTime = 0f;
             }
         }
+        audioSource.PlayOneShot(damageSound);
+
     }
 
     public void RestoreHealth()
@@ -126,6 +131,7 @@ public class PlayerStats : MonoBehaviour
         else if (levelManager.currentCheckpoint == null)    
         {
             NavigationController.SetRetryScene(SceneManager.GetActiveScene().buildIndex);
+            audioSource.PlayOneShot(gameOverSound);
             SceneManager.LoadScene("GameOver");
         }
     }
